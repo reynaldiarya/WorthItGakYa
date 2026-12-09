@@ -1,10 +1,12 @@
 import { ChevronDown, TriangleAlert } from 'lucide-react';
-import type { Catalog } from '../lib/data';
+
 import { getUmkTrend } from '../lib/data';
-import type { Errors, Offer } from '../lib/decision';
 import { getFinance, getOfferCity, getOfferWage, offerFieldId } from '../lib/decision';
 import { formatDate, formatNumber, rupiah } from '../lib/format';
 import { CardHeading, DataBadge, InputField, SourceLink } from './ui';
+
+import type { Errors, Offer } from '../lib/decision';
+import type { Catalog } from '../lib/data';
 
 const missingData = 'Data belum tersedia, isi manual';
 

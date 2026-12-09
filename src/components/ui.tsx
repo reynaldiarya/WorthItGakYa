@@ -1,8 +1,10 @@
 import { ChevronDown, ExternalLink } from 'lucide-react';
 import { useId } from 'react';
+
+import { formatDate } from '../lib/format';
+
 import type { InputHTMLAttributes, ReactNode, SelectHTMLAttributes } from 'react';
 import type { Metadata } from '../lib/data-schema';
-import { formatDate } from '../lib/format';
 
 type FieldProps = {
   id: string;

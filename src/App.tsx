@@ -1,5 +1,6 @@
 import { Database, RotateCcw, Scale } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
+
 import { Alternatives } from './components/Alternatives';
 import { Results } from './components/Results';
 import { Sources } from './components/Sources';
@@ -7,7 +8,6 @@ import { StepNavigation } from './components/StepNavigation';
 import { WeightEditor } from './components/WeightEditor';
 import { catalog } from './lib/catalog';
 import { defaultReferenceYear } from './lib/data';
-import type { Criterion, Offer, Step } from './lib/decision';
 import {
   criterionFieldId,
   maxOffers,
@@ -21,6 +21,8 @@ import {
   valueField,
 } from './lib/decision';
 import { loadDecision, resetStoredDecision, saveDecision } from './lib/storage';
+
+import type { Criterion, Offer, Step } from './lib/decision';
 
 const defaultYear = defaultReferenceYear(catalog.years, new Date().getFullYear());
 const newId = () => crypto.getRandomValues(new Uint32Array(2)).join('-');

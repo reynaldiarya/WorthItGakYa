@@ -1,5 +1,7 @@
 import { z } from 'zod';
+
 import { decisionSchema, newDecision, validateOffer, validateSettings } from './decision';
+
 import type { Decision } from './decision';
 import type { Catalog } from './data';
 

@@ -1,8 +1,8 @@
 on:
   push:
-    branches: 
+    branches:
       - main
-      
+
 name: 🚀 Deploy website on push
 
 jobs:
@@ -16,12 +16,12 @@ jobs:
       - name: 🧰 Setup Node.js
         uses: actions/setup-node@v7
         with:
-            node-version: '24'
-      
+          node-version: '24'
+
       - run: npm install
       - run: npm test
       - run: npm run build
-      
+
       - name: ⚙️ Configure GitHub Pages
         uses: actions/configure-pages@v6
 

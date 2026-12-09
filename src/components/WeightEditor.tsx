@@ -1,10 +1,12 @@
 import { ArrowLeft, ArrowRight, ChevronDown, Plus, Trash2 } from 'lucide-react';
-import type { Decision, Errors, Criterion } from '../lib/decision';
+
 import { criterionFieldId, offerName, parseNumber } from '../lib/decision';
 import { formatNumber } from '../lib/format';
 import { normalizeWeights } from '../lib/saw';
 import { CriterionValue } from './CriterionValue';
 import { CardHeading, InputField, SelectField } from './ui';
+
+import type { Decision, Errors, Criterion } from '../lib/decision';
 
 type Props = {
   decision: Decision;

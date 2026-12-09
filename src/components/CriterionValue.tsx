@@ -1,6 +1,7 @@
-import type { Criterion, Errors, Offer } from '../lib/decision';
 import { offerFieldId, valueField } from '../lib/decision';
 import { InputField, SelectField } from './ui';
+
+import type { Criterion, Errors, Offer } from '../lib/decision';
 
 const ratingOptions = [
   '1 - Sangat rendah',

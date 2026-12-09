@@ -1,8 +1,10 @@
 import { ArrowLeft, Database } from 'lucide-react';
-import type { Catalog } from '../lib/data';
-import type { Metadata } from '../lib/data-schema';
+
 import { formatDate } from '../lib/format';
 import { CardHeading, DataBadge, SourceLink } from './ui';
+
+import type { Catalog } from '../lib/data';
+import type { Metadata } from '../lib/data-schema';
 
 type SourceRow = Metadata & { name: string; details: string };
 

@@ -1,8 +1,10 @@
 import { z } from 'zod';
+
 import { profiles, yearSchema } from './data-schema';
 import { getProfileCosts, getWageReference } from './data';
-import type { Catalog } from './data';
 import { criterionTypes } from './saw';
+
+import type { Catalog } from './data';
 import type { Thresholds } from './saw';
 
 export const manualLocation = 'manual';

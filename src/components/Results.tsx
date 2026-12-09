@@ -1,7 +1,6 @@
 import { ArrowLeft, ChevronDown, Download, Printer, TriangleAlert } from 'lucide-react';
-import type { Catalog } from '../lib/data';
+
 import { getProfileCosts } from '../lib/data';
-import type { Decision } from '../lib/decision';
 import {
   getFinance,
   getOfferCity,
@@ -11,9 +10,12 @@ import {
   parseNumber,
 } from '../lib/decision';
 import { formatNumber, rupiah } from '../lib/format';
-import type { Contribution, Verdict } from '../lib/saw';
 import { analyzeSensitivity, getVerdict, rankAlternatives } from '../lib/saw';
 import { CardHeading } from './ui';
+
+import type { Contribution, Verdict } from '../lib/saw';
+import type { Decision } from '../lib/decision';
+import type { Catalog } from '../lib/data';
 
 const verdictAppearance: Record<Verdict, { label: string; classes: string }> = {
   take: { label: 'Layak diambil', classes: 'bg-mint text-good' },

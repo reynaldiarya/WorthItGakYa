@@ -1,4 +1,5 @@
 import { readFileSync, readdirSync } from 'node:fs';
+
 import { getUmkWarnings } from '../src/lib/data';
 import { livingCostsSchema, umkSchema, umpSchema } from '../src/lib/data-schema';
 

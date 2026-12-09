@@ -6,6 +6,7 @@ import { parseArgs } from 'node:util';
 import { parse } from 'csv-parse/sync';
 import { readSheet } from 'read-excel-file/node';
 import { z } from 'zod';
+
 import { umkSchema } from '../src/lib/data-schema';
 
 // BPS province codes from the SIRUSA catalog linked in DATA.md.
@@ -170,7 +171,8 @@ async function main() {
       };
     } catch (error) {
       throw new Error(
-        `Baris data ${index + 1}: ${error instanceof Error ? error.message : String(error)}`
+        `Baris data ${index + 1}: ${error instanceof Error ? error.message : String(error)}`,
+        { cause: error }
       );
     }
   });

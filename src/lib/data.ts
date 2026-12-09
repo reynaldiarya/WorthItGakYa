@@ -1,4 +1,5 @@
 import { provinceKey } from './data-schema';
+
 import type {
   CostKey,
   LivingCost,

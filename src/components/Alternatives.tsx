@@ -1,9 +1,7 @@
 import { ArrowRight, Info, Plus, Trash2 } from 'lucide-react';
-import type { KeyboardEvent } from 'react';
-import type { Catalog } from '../lib/data';
+
 import { getProfileCosts } from '../lib/data';
 import { profiles, provinceKey } from '../lib/data-schema';
-import type { Criterion, Errors, Offer } from '../lib/decision';
 import {
   expenseFields,
   manualLocation,
@@ -16,6 +14,10 @@ import { formatNumber, rupiah } from '../lib/format';
 import { CriterionValue } from './CriterionValue';
 import { OfferSummary } from './OfferSummary';
 import { CardHeading, DataBadge, InputField, SelectField, SourceLink } from './ui';
+
+import type { Criterion, Errors, Offer } from '../lib/decision';
+import type { Catalog } from '../lib/data';
+import type { KeyboardEvent } from 'react';
 
 type Props = {
   catalog: Catalog;
