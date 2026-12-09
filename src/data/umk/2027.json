@@ -1,0 +1,1157 @@
+{
+  "year": 2027,
+  "regions": [
+    {
+      "id": "2101",
+      "name": "Kabupaten Karimun",
+      "province": "Kepulauan Riau",
+      "minimumWage": 4574588,
+      "source": "https://kepriprov.go.id/siaran-pers/694-rilis-diskominfo-xi-2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "2102",
+      "name": "Kabupaten Bintan",
+      "province": "Kepulauan Riau",
+      "minimumWage": 4964201,
+      "source": "https://kepriprov.go.id/siaran-pers/694-rilis-diskominfo-xi-2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "2103",
+      "name": "Kabupaten Natuna",
+      "province": "Kepulauan Riau",
+      "minimumWage": 4259092,
+      "source": "https://kepriprov.go.id/siaran-pers/694-rilis-diskominfo-xi-2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "2104",
+      "name": "Kabupaten Lingga",
+      "province": "Kepulauan Riau",
+      "minimumWage": 4229356,
+      "source": "https://kepriprov.go.id/siaran-pers/694-rilis-diskominfo-xi-2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "2105",
+      "name": "Kabupaten Kepulauan Anambas",
+      "province": "Kepulauan Riau",
+      "minimumWage": 4795017,
+      "source": "https://kepriprov.go.id/siaran-pers/694-rilis-diskominfo-xi-2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "2171",
+      "name": "Kota Batam",
+      "province": "Kepulauan Riau",
+      "minimumWage": 5816625,
+      "source": "https://kepriprov.go.id/siaran-pers/694-rilis-diskominfo-xi-2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "2172",
+      "name": "Kota Tanjungpinang",
+      "province": "Kepulauan Riau",
+      "minimumWage": 4229356,
+      "source": "https://kepriprov.go.id/siaran-pers/694-rilis-diskominfo-xi-2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3201",
+      "name": "Kabupaten Bogor",
+      "province": "Jawa Barat",
+      "minimumWage": 5514215,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3202",
+      "name": "Kabupaten Sukabumi",
+      "province": "Jawa Barat",
+      "minimumWage": 4116542,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3203",
+      "name": "Kabupaten Cianjur",
+      "province": "Jawa Barat",
+      "minimumWage": 3600000,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3204",
+      "name": "Kabupaten Bandung",
+      "province": "Jawa Barat",
+      "minimumWage": 4273454,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3205",
+      "name": "Kabupaten Garut",
+      "province": "Jawa Barat",
+      "minimumWage": 3096369,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3206",
+      "name": "Kabupaten Tasikmalaya",
+      "province": "Jawa Barat",
+      "minimumWage": 3115122,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3208",
+      "name": "Kabupaten Kuningan",
+      "province": "Jawa Barat",
+      "minimumWage": 3098745,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3209",
+      "name": "Kabupaten Cirebon",
+      "province": "Jawa Barat",
+      "minimumWage": 3181908,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3210",
+      "name": "Kabupaten Majalengka",
+      "province": "Jawa Barat",
+      "minimumWage": 3254225,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3211",
+      "name": "Kabupaten Sumedang",
+      "province": "Jawa Barat",
+      "minimumWage": 4269478,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3212",
+      "name": "Kabupaten Indramayu",
+      "province": "Jawa Barat",
+      "minimumWage": 3097768,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3213",
+      "name": "Kabupaten Subang",
+      "province": "Jawa Barat",
+      "minimumWage": 4005385,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3214",
+      "name": "Kabupaten Purwakarta",
+      "province": "Jawa Barat",
+      "minimumWage": 5425150,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3215",
+      "name": "Kabupaten Karawang",
+      "province": "Jawa Barat",
+      "minimumWage": 6296284,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3216",
+      "name": "Kabupaten Bekasi",
+      "province": "Jawa Barat",
+      "minimumWage": 6427656,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3217",
+      "name": "Kabupaten Bandung Barat",
+      "province": "Jawa Barat",
+      "minimumWage": 4321021,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3218",
+      "name": "Kabupaten Pangandaran",
+      "province": "Jawa Barat",
+      "minimumWage": 3096369,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3271",
+      "name": "Kota Bogor",
+      "province": "Jawa Barat",
+      "minimumWage": 5822374,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3272",
+      "name": "Kota Sukabumi",
+      "province": "Jawa Barat",
+      "minimumWage": 3378628,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3273",
+      "name": "Kota Bandung",
+      "province": "Jawa Barat",
+      "minimumWage": 5075356,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3274",
+      "name": "Kota Cirebon",
+      "province": "Jawa Barat",
+      "minimumWage": 3123331,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3275",
+      "name": "Kota Bekasi",
+      "province": "Jawa Barat",
+      "minimumWage": 6480058,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3276",
+      "name": "Kota Depok",
+      "province": "Jawa Barat",
+      "minimumWage": 5924988,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3277",
+      "name": "Kota Cimahi",
+      "province": "Jawa Barat",
+      "minimumWage": 4350647,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3278",
+      "name": "Kota Tasikmalaya",
+      "province": "Jawa Barat",
+      "minimumWage": 3235155,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2026kg0320740.pdf",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3301",
+      "name": "Kabupaten Cilacap",
+      "province": "Jawa Tengah",
+      "minimumWage": 2953164,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3302",
+      "name": "Kabupaten Banyumas",
+      "province": "Jawa Tengah",
+      "minimumWage": 2657730,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3303",
+      "name": "Kabupaten Purbalingga",
+      "province": "Jawa Tengah",
+      "minimumWage": 2655970.57,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3304",
+      "name": "Kabupaten Banjarnegara",
+      "province": "Jawa Tengah",
+      "minimumWage": 2680670,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3306",
+      "name": "Kabupaten Purworejo",
+      "province": "Jawa Tengah",
+      "minimumWage": 2670000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3307",
+      "name": "Kabupaten Wonosobo",
+      "province": "Jawa Tengah",
+      "minimumWage": 2700000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3308",
+      "name": "Kabupaten Magelang",
+      "province": "Jawa Tengah",
+      "minimumWage": 2782877,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3309",
+      "name": "Kabupaten Boyolali",
+      "province": "Jawa Tengah",
+      "minimumWage": 2705000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3310",
+      "name": "Kabupaten Klaten",
+      "province": "Jawa Tengah",
+      "minimumWage": 2699177,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3311",
+      "name": "Kabupaten Sukoharjo",
+      "province": "Jawa Tengah",
+      "minimumWage": 2663000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3312",
+      "name": "Kabupaten Wonogiri",
+      "province": "Jawa Tengah",
+      "minimumWage": 2668000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3313",
+      "name": "Kabupaten Karanganyar",
+      "province": "Jawa Tengah",
+      "minimumWage": 2797178,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3314",
+      "name": "Kabupaten Sragen",
+      "province": "Jawa Tengah",
+      "minimumWage": 2670000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3316",
+      "name": "Kabupaten Blora",
+      "province": "Jawa Tengah",
+      "minimumWage": 2680670,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3317",
+      "name": "Kabupaten Rembang",
+      "province": "Jawa Tengah",
+      "minimumWage": 2680670,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3318",
+      "name": "Kabupaten Pati",
+      "province": "Jawa Tengah",
+      "minimumWage": 2700000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3319",
+      "name": "Kabupaten Kudus",
+      "province": "Jawa Tengah",
+      "minimumWage": 3070000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3320",
+      "name": "Kabupaten Jepara",
+      "province": "Jawa Tengah",
+      "minimumWage": 2953879,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3321",
+      "name": "Kabupaten Demak",
+      "province": "Jawa Tengah",
+      "minimumWage": 3489893,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3322",
+      "name": "Kabupaten Semarang",
+      "province": "Jawa Tengah",
+      "minimumWage": 3395000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3323",
+      "name": "Kabupaten Temanggung",
+      "province": "Jawa Tengah",
+      "minimumWage": 2685000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3324",
+      "name": "Kabupaten Kendal",
+      "province": "Jawa Tengah",
+      "minimumWage": 3489893,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3325",
+      "name": "Kabupaten Batang",
+      "province": "Jawa Tengah",
+      "minimumWage": 2942346,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3326",
+      "name": "Kabupaten Pekalongan",
+      "province": "Jawa Tengah",
+      "minimumWage": 2833598,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3327",
+      "name": "Kabupaten Pemalang",
+      "province": "Jawa Tengah",
+      "minimumWage": 2783773,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3328",
+      "name": "Kabupaten Tegal",
+      "province": "Jawa Tengah",
+      "minimumWage": 2749406,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3329",
+      "name": "Kabupaten Brebes",
+      "province": "Jawa Tengah",
+      "minimumWage": 2703615.67,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3372",
+      "name": "Kota Surakarta",
+      "province": "Jawa Tengah",
+      "minimumWage": 2796417,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3373",
+      "name": "Kota Salatiga",
+      "province": "Jawa Tengah",
+      "minimumWage": 2913163.72,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3374",
+      "name": "Kota Semarang",
+      "province": "Jawa Tengah",
+      "minimumWage": 4011616,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3375",
+      "name": "Kota Pekalongan",
+      "province": "Jawa Tengah",
+      "minimumWage": 2895926,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3376",
+      "name": "Kota Tegal",
+      "province": "Jawa Tengah",
+      "minimumWage": 2755412,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-452_th_2026",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3401",
+      "name": "Kabupaten Kulon Progo",
+      "province": "DI Yogyakarta",
+      "minimumWage": 2726300,
+      "source": "https://www.cnnindonesia.com/ekonomi/20261124185526-92-1430992/pemda-diy-umumkan-umk-2027-tertinggi-kota-yogyakarta-rp301-juta/amp",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3402",
+      "name": "Kabupaten Bantul",
+      "province": "DI Yogyakarta",
+      "minimumWage": 2727000,
+      "source": "https://www.cnnindonesia.com/ekonomi/20261124185526-92-1430992/pemda-diy-umumkan-umk-2027-tertinggi-kota-yogyakarta-rp301-juta/amp",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3403",
+      "name": "Kabupaten Gunungkidul",
+      "province": "DI Yogyakarta",
+      "minimumWage": 2726000,
+      "source": "https://www.cnnindonesia.com/ekonomi/20261124185526-92-1430992/pemda-diy-umumkan-umk-2027-tertinggi-kota-yogyakarta-rp301-juta/amp",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3404",
+      "name": "Kabupaten Sleman",
+      "province": "DI Yogyakarta",
+      "minimumWage": 2834658,
+      "source": "https://www.cnnindonesia.com/ekonomi/20261124185526-92-1430992/pemda-diy-umumkan-umk-2027-tertinggi-kota-yogyakarta-rp301-juta/amp",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3471",
+      "name": "Kota Yogyakarta",
+      "province": "DI Yogyakarta",
+      "minimumWage": 3015487,
+      "source": "https://www.cnnindonesia.com/ekonomi/20261124185526-92-1430992/pemda-diy-umumkan-umk-2027-tertinggi-kota-yogyakarta-rp301-juta/amp",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "3501",
+      "name": "Kabupaten Pacitan",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3502",
+      "name": "Kabupaten Ponorogo",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3503",
+      "name": "Kabupaten Trenggalek",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3504",
+      "name": "Kabupaten Tulungagung",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3505",
+      "name": "Kabupaten Blitar",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3506",
+      "name": "Kabupaten Kediri",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3507",
+      "name": "Kabupaten Malang",
+      "province": "Jawa Timur",
+      "minimumWage": 4062749.59,
+      "source": "https://disnakerkopum.pasuruankota.go.id/2026/11/26/penetapan-umk-terbaru-berdasarkan-surat-keputusan-gubernur-jawa-timur/",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3508",
+      "name": "Kabupaten Lumajang",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3509",
+      "name": "Kabupaten Jember",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3510",
+      "name": "Kabupaten Banyuwangi",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3511",
+      "name": "Kabupaten Bondowoso",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3512",
+      "name": "Kabupaten Situbondo",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3513",
+      "name": "Kabupaten Probolinggo",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3514",
+      "name": "Kabupaten Pasuruan",
+      "province": "Jawa Timur",
+      "minimumWage": 5507242,
+      "source": "https://disnakerkopum.pasuruankota.go.id/2026/11/26/penetapan-umk-terbaru-berdasarkan-surat-keputusan-gubernur-jawa-timur/",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3515",
+      "name": "Kabupaten Sidoarjo",
+      "province": "Jawa Timur",
+      "minimumWage": 5554948.87,
+      "source": "https://disnakerkopum.pasuruankota.go.id/2026/11/26/penetapan-umk-terbaru-berdasarkan-surat-keputusan-gubernur-jawa-timur/",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3516",
+      "name": "Kabupaten Mojokerto",
+      "province": "Jawa Timur",
+      "minimumWage": 5544949.96,
+      "source": "https://disnakerkopum.pasuruankota.go.id/2026/11/26/penetapan-umk-terbaru-berdasarkan-surat-keputusan-gubernur-jawa-timur/",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3517",
+      "name": "Kabupaten Jombang",
+      "province": "Jawa Timur",
+      "minimumWage": 3539522.4,
+      "source": "https://disnakerkopum.pasuruankota.go.id/2026/11/26/penetapan-umk-terbaru-berdasarkan-surat-keputusan-gubernur-jawa-timur/",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3518",
+      "name": "Kabupaten Nganjuk",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3519",
+      "name": "Kabupaten Madiun",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3520",
+      "name": "Kabupaten Magetan",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3521",
+      "name": "Kabupaten Ngawi",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3522",
+      "name": "Kabupaten Bojonegoro",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3523",
+      "name": "Kabupaten Tuban",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3524",
+      "name": "Kabupaten Lamongan",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3525",
+      "name": "Kabupaten Gresik",
+      "province": "Jawa Timur",
+      "minimumWage": 5559079.07,
+      "source": "https://disnakerkopum.pasuruankota.go.id/2026/11/26/penetapan-umk-terbaru-berdasarkan-surat-keputusan-gubernur-jawa-timur/",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3526",
+      "name": "Kabupaten Bangkalan",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3527",
+      "name": "Kabupaten Sampang",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3528",
+      "name": "Kabupaten Pamekasan",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3529",
+      "name": "Kabupaten Sumenep",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3571",
+      "name": "Kota Kediri",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3572",
+      "name": "Kota Blitar",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3573",
+      "name": "Kota Malang",
+      "province": "Jawa Timur",
+      "minimumWage": 4008702,
+      "source": "https://disnakerkopum.pasuruankota.go.id/2026/11/26/penetapan-umk-terbaru-berdasarkan-surat-keputusan-gubernur-jawa-timur/",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3574",
+      "name": "Kota Probolinggo",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3575",
+      "name": "Kota Pasuruan",
+      "province": "Jawa Timur",
+      "minimumWage": 3791144,
+      "source": "https://disnakerkopum.pasuruankota.go.id/2026/11/26/penetapan-umk-terbaru-berdasarkan-surat-keputusan-gubernur-jawa-timur/",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3576",
+      "name": "Kota Mojokerto",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3577",
+      "name": "Kota Madiun",
+      "province": "Jawa Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3578",
+      "name": "Kota Surabaya",
+      "province": "Jawa Timur",
+      "minimumWage": 5659011.72,
+      "source": "https://disnakerkopum.pasuruankota.go.id/2026/11/26/penetapan-umk-terbaru-berdasarkan-surat-keputusan-gubernur-jawa-timur/",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3579",
+      "name": "Kota Batu",
+      "province": "Jawa Timur",
+      "minimumWage": 3785139,
+      "source": "https://disnakerkopum.pasuruankota.go.id/2026/11/26/penetapan-umk-terbaru-berdasarkan-surat-keputusan-gubernur-jawa-timur/",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3601",
+      "name": "Kabupaten Pandeglang",
+      "province": "Banten",
+      "minimumWage": 3587421.94,
+      "source": "https://bantenprov.go.id/index.php/berita/gubernur-banten-andra-soni-tetapkan-umk-2027-sesuai-rekomendasi-daerah-kota-cilegon-tertinggi",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3602",
+      "name": "Kabupaten Lebak",
+      "province": "Banten",
+      "minimumWage": 3601286.99,
+      "source": "https://bantenprov.go.id/index.php/berita/gubernur-banten-andra-soni-tetapkan-umk-2027-sesuai-rekomendasi-daerah-kota-cilegon-tertinggi",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3603",
+      "name": "Kabupaten Tangerang",
+      "province": "Banten",
+      "minimumWage": 5580783,
+      "source": "https://bantenprov.go.id/index.php/berita/gubernur-banten-andra-soni-tetapkan-umk-2027-sesuai-rekomendasi-daerah-kota-cilegon-tertinggi",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3604",
+      "name": "Kabupaten Serang",
+      "province": "Banten",
+      "minimumWage": 5552633.1,
+      "source": "https://bantenprov.go.id/index.php/berita/gubernur-banten-andra-soni-tetapkan-umk-2027-sesuai-rekomendasi-daerah-kota-cilegon-tertinggi",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3671",
+      "name": "Kota Tangerang",
+      "province": "Banten",
+      "minimumWage": 5750389.31,
+      "source": "https://bantenprov.go.id/index.php/berita/gubernur-banten-andra-soni-tetapkan-umk-2027-sesuai-rekomendasi-daerah-kota-cilegon-tertinggi",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3672",
+      "name": "Kota Cilegon",
+      "province": "Banten",
+      "minimumWage": 5926223.53,
+      "source": "https://bantenprov.go.id/index.php/berita/gubernur-banten-andra-soni-tetapkan-umk-2027-sesuai-rekomendasi-daerah-kota-cilegon-tertinggi",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3673",
+      "name": "Kota Serang",
+      "province": "Banten",
+      "minimumWage": 4982227.86,
+      "source": "https://bantenprov.go.id/index.php/berita/gubernur-banten-andra-soni-tetapkan-umk-2027-sesuai-rekomendasi-daerah-kota-cilegon-tertinggi",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "3674",
+      "name": "Kota Tangerang Selatan",
+      "province": "Banten",
+      "minimumWage": 5556970,
+      "source": "https://bantenprov.go.id/index.php/berita/gubernur-banten-andra-soni-tetapkan-umk-2027-sesuai-rekomendasi-daerah-kota-cilegon-tertinggi",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "5102",
+      "name": "Kabupaten Tabanan",
+      "province": "Bali",
+      "minimumWage": 4589011.78,
+      "source": "https://www.balipost.com/news/2026/11/26/599987/Gubernur-Bali-Tetapkan-Besaran-UMK...html",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "5103",
+      "name": "Kabupaten Badung",
+      "province": "Bali",
+      "minimumWage": 4900000,
+      "source": "https://www.balipost.com/news/2026/11/26/599987/Gubernur-Bali-Tetapkan-Besaran-UMK...html",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "5104",
+      "name": "Kabupaten Gianyar",
+      "province": "Bali",
+      "minimumWage": 4651719.23,
+      "source": "https://www.balipost.com/news/2026/11/26/599987/Gubernur-Bali-Tetapkan-Besaran-UMK...html",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "5171",
+      "name": "Kota Denpasar",
+      "province": "Bali",
+      "minimumWage": 4787251,
+      "source": "https://www.balipost.com/news/2026/11/26/599987/Gubernur-Bali-Tetapkan-Besaran-UMK...html",
+      "sourceDate": "2026-11-24",
+      "status": "official"
+    },
+    {
+      "id": "6401",
+      "name": "Kabupaten Paser",
+      "province": "Kalimantan Timur",
+      "minimumWage": 4082597,
+      "source": "https://diskominfo.kaltimprov.go.id/berita/ini-rincian-umk-2027-se-kalimantan-timur-berau-tertinggi-rp4-62-juta",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "6402",
+      "name": "Kabupaten Kutai Barat",
+      "province": "Kalimantan Timur",
+      "minimumWage": 4552526,
+      "source": "https://diskominfo.kaltimprov.go.id/berita/ini-rincian-umk-2027-se-kalimantan-timur-berau-tertinggi-rp4-62-juta",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "6403",
+      "name": "Kabupaten Kutai Kartanegara",
+      "province": "Kalimantan Timur",
+      "minimumWage": 4287589,
+      "source": "https://diskominfo.kaltimprov.go.id/berita/ini-rincian-umk-2027-se-kalimantan-timur-berau-tertinggi-rp4-62-juta",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "6404",
+      "name": "Kabupaten Kutai Timur",
+      "province": "Kalimantan Timur",
+      "minimumWage": 4272028,
+      "source": "https://diskominfo.kaltimprov.go.id/berita/ini-rincian-umk-2027-se-kalimantan-timur-berau-tertinggi-rp4-62-juta",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "6405",
+      "name": "Kabupaten Berau",
+      "province": "Kalimantan Timur",
+      "minimumWage": 4620565,
+      "source": "https://diskominfo.kaltimprov.go.id/berita/ini-rincian-umk-2027-se-kalimantan-timur-berau-tertinggi-rp4-62-juta",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "6409",
+      "name": "Kabupaten Penajam Paser Utara",
+      "province": "Kalimantan Timur",
+      "minimumWage": 4552000,
+      "source": "https://diskominfo.kaltimprov.go.id/berita/ini-rincian-umk-2027-se-kalimantan-timur-berau-tertinggi-rp4-62-juta",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "6471",
+      "name": "Kota Balikpapan",
+      "province": "Kalimantan Timur",
+      "minimumWage": 4316400,
+      "source": "https://diskominfo.kaltimprov.go.id/berita/ini-rincian-umk-2027-se-kalimantan-timur-berau-tertinggi-rp4-62-juta",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "6472",
+      "name": "Kota Samarinda",
+      "province": "Kalimantan Timur",
+      "minimumWage": 4353159,
+      "source": "https://diskominfo.kaltimprov.go.id/berita/ini-rincian-umk-2027-se-kalimantan-timur-berau-tertinggi-rp4-62-juta",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    },
+    {
+      "id": "6474",
+      "name": "Kota Bontang",
+      "province": "Kalimantan Timur",
+      "minimumWage": 4072934,
+      "source": "https://diskominfo.kaltimprov.go.id/berita/ini-rincian-umk-2027-se-kalimantan-timur-berau-tertinggi-rp4-62-juta",
+      "sourceDate": "2026-11-25",
+      "status": "official"
+    }
+  ]
+}

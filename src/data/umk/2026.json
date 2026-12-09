@@ -1,0 +1,4631 @@
+{
+  "year": 2026,
+  "regions": [
+    {
+      "id": "1101",
+      "name": "Kabupaten Simeulue",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1102",
+      "name": "Kabupaten Aceh Singkil",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1103",
+      "name": "Kabupaten Aceh Selatan",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1104",
+      "name": "Kabupaten Aceh Tenggara",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1105",
+      "name": "Kabupaten Aceh Timur",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1106",
+      "name": "Kabupaten Aceh Tengah",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1107",
+      "name": "Kabupaten Aceh Barat",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1108",
+      "name": "Kabupaten Aceh Besar",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1109",
+      "name": "Kabupaten Pidie",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1110",
+      "name": "Kabupaten Bireuen",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1111",
+      "name": "Kabupaten Aceh Utara",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1112",
+      "name": "Kabupaten Aceh Barat Daya",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1113",
+      "name": "Kabupaten Gayo Lues",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1114",
+      "name": "Kabupaten Aceh Tamiang",
+      "province": "Aceh",
+      "minimumWage": 3978204,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1115",
+      "name": "Kabupaten Nagan Raya",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1116",
+      "name": "Kabupaten Aceh Jaya",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1117",
+      "name": "Kabupaten Bener Meriah",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1118",
+      "name": "Kabupaten Pidie Jaya",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1171",
+      "name": "Kota Banda Aceh",
+      "province": "Aceh",
+      "minimumWage": 4162965,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1172",
+      "name": "Kota Sabang",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1173",
+      "name": "Kota Langsa",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1174",
+      "name": "Kota Lhokseumawe",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1175",
+      "name": "Kota Subulussalam",
+      "province": "Aceh",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1201",
+      "name": "Kabupaten Nias",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1202",
+      "name": "Kabupaten Mandailing Natal",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1203",
+      "name": "Kabupaten Tapanuli Selatan",
+      "province": "Sumatera Utara",
+      "minimumWage": 3567941,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1204",
+      "name": "Kabupaten Tapanuli Tengah",
+      "province": "Sumatera Utara",
+      "minimumWage": 3509004,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1205",
+      "name": "Kabupaten Tapanuli Utara",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1206",
+      "name": "Kabupaten Toba",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1207",
+      "name": "Kabupaten Labuhanbatu",
+      "province": "Sumatera Utara",
+      "minimumWage": 3748181,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1208",
+      "name": "Kabupaten Asahan",
+      "province": "Sumatera Utara",
+      "minimumWage": 3531361,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1209",
+      "name": "Kabupaten Simalungun",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1210",
+      "name": "Kabupaten Dairi",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1211",
+      "name": "Kabupaten Karo",
+      "province": "Sumatera Utara",
+      "minimumWage": 3843153,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1212",
+      "name": "Kabupaten Deli Serdang",
+      "province": "Sumatera Utara",
+      "minimumWage": 4041543,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1213",
+      "name": "Kabupaten Langkat",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1214",
+      "name": "Kabupaten Nias Selatan",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1215",
+      "name": "Kabupaten Humbang Hasundutan",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1216",
+      "name": "Kabupaten Pakpak Bharat",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1217",
+      "name": "Kabupaten Samosir",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1218",
+      "name": "Kabupaten Serdang Bedagai",
+      "province": "Sumatera Utara",
+      "minimumWage": 3605983,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1219",
+      "name": "Kabupaten Batu Bara",
+      "province": "Sumatera Utara",
+      "minimumWage": 3970000,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1220",
+      "name": "Kabupaten Padang Lawas Utara",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1221",
+      "name": "Kabupaten Padang Lawas",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1222",
+      "name": "Kabupaten Labuhanbatu Selatan",
+      "province": "Sumatera Utara",
+      "minimumWage": 3690000,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1223",
+      "name": "Kabupaten Labuhanbatu Utara",
+      "province": "Sumatera Utara",
+      "minimumWage": 3603415,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1224",
+      "name": "Kabupaten Nias Utara",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1225",
+      "name": "Kabupaten Nias Barat",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1271",
+      "name": "Kota Sibolga",
+      "province": "Sumatera Utara",
+      "minimumWage": 3668667.5,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1272",
+      "name": "Kota Tanjungbalai",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1273",
+      "name": "Kota Pematangsiantar",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1274",
+      "name": "Kota Tebing Tinggi",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1275",
+      "name": "Kota Medan",
+      "province": "Sumatera Utara",
+      "minimumWage": 4335198,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1276",
+      "name": "Kota Binjai",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1277",
+      "name": "Kota Padangsidimpuan",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1278",
+      "name": "Kota Gunungsitoli",
+      "province": "Sumatera Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1301",
+      "name": "Kabupaten Kepulauan Mentawai",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1302",
+      "name": "Kabupaten Pesisir Selatan",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1303",
+      "name": "Kabupaten Solok",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1304",
+      "name": "Kabupaten Sijunjung",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1305",
+      "name": "Kabupaten Tanah Datar",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1306",
+      "name": "Kabupaten Padang Pariaman",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1307",
+      "name": "Kabupaten Agam",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1308",
+      "name": "Kabupaten Lima Puluh Kota",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1309",
+      "name": "Kabupaten Pasaman",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1310",
+      "name": "Kabupaten Solok Selatan",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1311",
+      "name": "Kabupaten Dharmasraya",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1312",
+      "name": "Kabupaten Pasaman Barat",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1371",
+      "name": "Kota Padang",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1372",
+      "name": "Kota Solok",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1373",
+      "name": "Kota Sawahlunto",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1374",
+      "name": "Kota Padang Panjang",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1375",
+      "name": "Kota Bukittinggi",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1376",
+      "name": "Kota Payakumbuh",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1377",
+      "name": "Kota Pariaman",
+      "province": "Sumatera Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1401",
+      "name": "Kabupaten Kuantan Singingi",
+      "province": "Riau",
+      "minimumWage": 3949466.98,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1402",
+      "name": "Kabupaten Indragiri Hulu",
+      "province": "Riau",
+      "minimumWage": 3988406.32,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1403",
+      "name": "Kabupaten Indragiri Hilir",
+      "province": "Riau",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1404",
+      "name": "Kabupaten Pelalawan",
+      "province": "Riau",
+      "minimumWage": 3894260.59,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1405",
+      "name": "Kabupaten Siak",
+      "province": "Riau",
+      "minimumWage": 4001327.33,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1406",
+      "name": "Kabupaten Kampar",
+      "province": "Riau",
+      "minimumWage": 3898210.7,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1407",
+      "name": "Kabupaten Rokan Hulu",
+      "province": "Riau",
+      "minimumWage": 3819353.01,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1408",
+      "name": "Kabupaten Bengkalis",
+      "province": "Riau",
+      "minimumWage": 4155317.75,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1409",
+      "name": "Kabupaten Rokan Hilir",
+      "province": "Riau",
+      "minimumWage": 3783052.9,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1410",
+      "name": "Kabupaten Kepulauan Meranti",
+      "province": "Riau",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1471",
+      "name": "Kota Pekanbaru",
+      "province": "Riau",
+      "minimumWage": 3998179.46,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1473",
+      "name": "Kota Dumai",
+      "province": "Riau",
+      "minimumWage": 4431174.69,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1501",
+      "name": "Kabupaten Kerinci",
+      "province": "Jambi",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1502",
+      "name": "Kabupaten Merangin",
+      "province": "Jambi",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1503",
+      "name": "Kabupaten Sarolangun",
+      "province": "Jambi",
+      "minimumWage": 3533562,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1504",
+      "name": "Kabupaten Batang Hari",
+      "province": "Jambi",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1505",
+      "name": "Kabupaten Muaro Jambi",
+      "province": "Jambi",
+      "minimumWage": 3651917,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1506",
+      "name": "Kabupaten Tanjung Jabung Timur",
+      "province": "Jambi",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1507",
+      "name": "Kabupaten Tanjung Jabung Barat",
+      "province": "Jambi",
+      "minimumWage": 3551430,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1508",
+      "name": "Kabupaten Tebo",
+      "province": "Jambi",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1509",
+      "name": "Kabupaten Bungo",
+      "province": "Jambi",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1571",
+      "name": "Kota Jambi",
+      "province": "Jambi",
+      "minimumWage": 3868963,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1572",
+      "name": "Kota Sungai Penuh",
+      "province": "Jambi",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1601",
+      "name": "Kabupaten Ogan Komering Ulu",
+      "province": "Sumatera Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1602",
+      "name": "Kabupaten Ogan Komering Ilir",
+      "province": "Sumatera Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1603",
+      "name": "Kabupaten Muara Enim",
+      "province": "Sumatera Selatan",
+      "minimumWage": 4178363,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1604",
+      "name": "Kabupaten Lahat",
+      "province": "Sumatera Selatan",
+      "minimumWage": 4041420,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1605",
+      "name": "Kabupaten Musi Rawas",
+      "province": "Sumatera Selatan",
+      "minimumWage": 4058812,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1606",
+      "name": "Kabupaten Musi Banyuasin",
+      "province": "Sumatera Selatan",
+      "minimumWage": 4039054,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1607",
+      "name": "Kabupaten Banyuasin",
+      "province": "Sumatera Selatan",
+      "minimumWage": 3976492,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1608",
+      "name": "Kabupaten Ogan Komering Ulu Selatan",
+      "province": "Sumatera Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1609",
+      "name": "Kabupaten Ogan Komering Ulu Timur",
+      "province": "Sumatera Selatan",
+      "minimumWage": 3993876,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1610",
+      "name": "Kabupaten Ogan Ilir",
+      "province": "Sumatera Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1611",
+      "name": "Kabupaten Empat Lawang",
+      "province": "Sumatera Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1612",
+      "name": "Kabupaten Penukal Abab Lematang Ilir",
+      "province": "Sumatera Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1613",
+      "name": "Kabupaten Musi Rawas Utara",
+      "province": "Sumatera Selatan",
+      "minimumWage": 4047385,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1671",
+      "name": "Kota Palembang",
+      "province": "Sumatera Selatan",
+      "minimumWage": 4192837,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "1672",
+      "name": "Kota Prabumulih",
+      "province": "Sumatera Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1673",
+      "name": "Kota Pagar Alam",
+      "province": "Sumatera Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1674",
+      "name": "Kota Lubuk Linggau",
+      "province": "Sumatera Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1701",
+      "name": "Kabupaten Bengkulu Selatan",
+      "province": "Bengkulu",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1702",
+      "name": "Kabupaten Rejang Lebong",
+      "province": "Bengkulu",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1703",
+      "name": "Kabupaten Bengkulu Utara",
+      "province": "Bengkulu",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1704",
+      "name": "Kabupaten Kaur",
+      "province": "Bengkulu",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1705",
+      "name": "Kabupaten Seluma",
+      "province": "Bengkulu",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1706",
+      "name": "Kabupaten Mukomuko",
+      "province": "Bengkulu",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1707",
+      "name": "Kabupaten Lebong",
+      "province": "Bengkulu",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1708",
+      "name": "Kabupaten Kepahiang",
+      "province": "Bengkulu",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1709",
+      "name": "Kabupaten Bengkulu Tengah",
+      "province": "Bengkulu",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1771",
+      "name": "Kota Bengkulu",
+      "province": "Bengkulu",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1801",
+      "name": "Kabupaten Lampung Barat",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1802",
+      "name": "Kabupaten Tanggamus",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1803",
+      "name": "Kabupaten Lampung Selatan",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1804",
+      "name": "Kabupaten Lampung Timur",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1805",
+      "name": "Kabupaten Lampung Tengah",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1806",
+      "name": "Kabupaten Lampung Utara",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1807",
+      "name": "Kabupaten Way Kanan",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1808",
+      "name": "Kabupaten Tulang Bawang",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1809",
+      "name": "Kabupaten Pesawaran",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1810",
+      "name": "Kabupaten Pringsewu",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1811",
+      "name": "Kabupaten Mesuji",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1812",
+      "name": "Kabupaten Tulang Bawang Barat",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1813",
+      "name": "Kabupaten Pesisir Barat",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1871",
+      "name": "Kota Bandar Lampung",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1872",
+      "name": "Kota Metro",
+      "province": "Lampung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1901",
+      "name": "Kabupaten Bangka",
+      "province": "Kepulauan Bangka Belitung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1902",
+      "name": "Kabupaten Belitung",
+      "province": "Kepulauan Bangka Belitung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1903",
+      "name": "Kabupaten Bangka Barat",
+      "province": "Kepulauan Bangka Belitung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1904",
+      "name": "Kabupaten Bangka Tengah",
+      "province": "Kepulauan Bangka Belitung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1905",
+      "name": "Kabupaten Bangka Selatan",
+      "province": "Kepulauan Bangka Belitung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1906",
+      "name": "Kabupaten Belitung Timur",
+      "province": "Kepulauan Bangka Belitung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "1971",
+      "name": "Kota Pangkalpinang",
+      "province": "Kepulauan Bangka Belitung",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "2101",
+      "name": "Kabupaten Karimun",
+      "province": "Kepulauan Riau",
+      "minimumWage": 4241935,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "2102",
+      "name": "Kabupaten Bintan",
+      "province": "Kepulauan Riau",
+      "minimumWage": 4583221,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "2103",
+      "name": "Kabupaten Natuna",
+      "province": "Kepulauan Riau",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "2104",
+      "name": "Kabupaten Lingga",
+      "province": "Kepulauan Riau",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "2105",
+      "name": "Kabupaten Kepulauan Anambas",
+      "province": "Kepulauan Riau",
+      "minimumWage": 4279851,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "2171",
+      "name": "Kota Batam",
+      "province": "Kepulauan Riau",
+      "minimumWage": 5357982,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "2172",
+      "name": "Kota Tanjungpinang",
+      "province": "Kepulauan Riau",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3101",
+      "name": "Kabupaten Administrasi Kepulauan Seribu",
+      "province": "DKI Jakarta",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3171",
+      "name": "Kota Administrasi Jakarta Selatan",
+      "province": "DKI Jakarta",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3172",
+      "name": "Kota Administrasi Jakarta Timur",
+      "province": "DKI Jakarta",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3173",
+      "name": "Kota Administrasi Jakarta Pusat",
+      "province": "DKI Jakarta",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3174",
+      "name": "Kota Administrasi Jakarta Barat",
+      "province": "DKI Jakarta",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3175",
+      "name": "Kota Administrasi Jakarta Utara",
+      "province": "DKI Jakarta",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "3201",
+      "name": "Kabupaten Bogor",
+      "province": "Jawa Barat",
+      "minimumWage": 5161769,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3202",
+      "name": "Kabupaten Sukabumi",
+      "province": "Jawa Barat",
+      "minimumWage": 3831926,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3203",
+      "name": "Kabupaten Cianjur",
+      "province": "Jawa Barat",
+      "minimumWage": 3316191,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3204",
+      "name": "Kabupaten Bandung",
+      "province": "Jawa Barat",
+      "minimumWage": 3972202,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3205",
+      "name": "Kabupaten Garut",
+      "province": "Jawa Barat",
+      "minimumWage": 2472227,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3206",
+      "name": "Kabupaten Tasikmalaya",
+      "province": "Jawa Barat",
+      "minimumWage": 2871874,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3207",
+      "name": "Kabupaten Ciamis",
+      "province": "Jawa Barat",
+      "minimumWage": 2373644,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3208",
+      "name": "Kabupaten Kuningan",
+      "province": "Jawa Barat",
+      "minimumWage": 2369380,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3209",
+      "name": "Kabupaten Cirebon",
+      "province": "Jawa Barat",
+      "minimumWage": 2880798,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3210",
+      "name": "Kabupaten Majalengka",
+      "province": "Jawa Barat",
+      "minimumWage": 2595368,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3211",
+      "name": "Kabupaten Sumedang",
+      "province": "Jawa Barat",
+      "minimumWage": 3949856,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3212",
+      "name": "Kabupaten Indramayu",
+      "province": "Jawa Barat",
+      "minimumWage": 2910254,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3213",
+      "name": "Kabupaten Subang",
+      "province": "Jawa Barat",
+      "minimumWage": 3737482,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3214",
+      "name": "Kabupaten Purwakarta",
+      "province": "Jawa Barat",
+      "minimumWage": 5052856,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3215",
+      "name": "Kabupaten Karawang",
+      "province": "Jawa Barat",
+      "minimumWage": 5886853,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3216",
+      "name": "Kabupaten Bekasi",
+      "province": "Jawa Barat",
+      "minimumWage": 5938885,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3217",
+      "name": "Kabupaten Bandung Barat",
+      "province": "Jawa Barat",
+      "minimumWage": 3984711,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3218",
+      "name": "Kabupaten Pangandaran",
+      "province": "Jawa Barat",
+      "minimumWage": 2351250,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3271",
+      "name": "Kota Bogor",
+      "province": "Jawa Barat",
+      "minimumWage": 5437203,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3272",
+      "name": "Kota Sukabumi",
+      "province": "Jawa Barat",
+      "minimumWage": 3192807,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3273",
+      "name": "Kota Bandung",
+      "province": "Jawa Barat",
+      "minimumWage": 4737678,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3274",
+      "name": "Kota Cirebon",
+      "province": "Jawa Barat",
+      "minimumWage": 2878646,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3275",
+      "name": "Kota Bekasi",
+      "province": "Jawa Barat",
+      "minimumWage": 5999443,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3276",
+      "name": "Kota Depok",
+      "province": "Jawa Barat",
+      "minimumWage": 5522662,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3277",
+      "name": "Kota Cimahi",
+      "province": "Jawa Barat",
+      "minimumWage": 4090568,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3278",
+      "name": "Kota Tasikmalaya",
+      "province": "Jawa Barat",
+      "minimumWage": 2980336,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3279",
+      "name": "Kota Banjar",
+      "province": "Jawa Barat",
+      "minimumWage": 2361241,
+      "source": "https://jdih.jabarprov.go.id/page/eksekusi_download/32/2025kg00320862.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3301",
+      "name": "Kabupaten Cilacap",
+      "province": "Jawa Tengah",
+      "minimumWage": 2773184,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3302",
+      "name": "Kabupaten Banyumas",
+      "province": "Jawa Tengah",
+      "minimumWage": 2474598.99,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3303",
+      "name": "Kabupaten Purbalingga",
+      "province": "Jawa Tengah",
+      "minimumWage": 2474721.94,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3304",
+      "name": "Kabupaten Banjarnegara",
+      "province": "Jawa Tengah",
+      "minimumWage": 2327813.08,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3305",
+      "name": "Kabupaten Kebumen",
+      "province": "Jawa Tengah",
+      "minimumWage": 2400000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3306",
+      "name": "Kabupaten Purworejo",
+      "province": "Jawa Tengah",
+      "minimumWage": 2401961.91,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3307",
+      "name": "Kabupaten Wonosobo",
+      "province": "Jawa Tengah",
+      "minimumWage": 2455038.01,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3308",
+      "name": "Kabupaten Magelang",
+      "province": "Jawa Tengah",
+      "minimumWage": 2607790,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3309",
+      "name": "Kabupaten Boyolali",
+      "province": "Jawa Tengah",
+      "minimumWage": 2537949,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3310",
+      "name": "Kabupaten Klaten",
+      "province": "Jawa Tengah",
+      "minimumWage": 2538691,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3311",
+      "name": "Kabupaten Sukoharjo",
+      "province": "Jawa Tengah",
+      "minimumWage": 2500000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3312",
+      "name": "Kabupaten Wonogiri",
+      "province": "Jawa Tengah",
+      "minimumWage": 2335126,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3313",
+      "name": "Kabupaten Karanganyar",
+      "province": "Jawa Tengah",
+      "minimumWage": 2592154.06,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3314",
+      "name": "Kabupaten Sragen",
+      "province": "Jawa Tengah",
+      "minimumWage": 2337700,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3315",
+      "name": "Kabupaten Grobogan",
+      "province": "Jawa Tengah",
+      "minimumWage": 2399186,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3316",
+      "name": "Kabupaten Blora",
+      "province": "Jawa Tengah",
+      "minimumWage": 2345695,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3317",
+      "name": "Kabupaten Rembang",
+      "province": "Jawa Tengah",
+      "minimumWage": 2386305,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3318",
+      "name": "Kabupaten Pati",
+      "province": "Jawa Tengah",
+      "minimumWage": 2485000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3319",
+      "name": "Kabupaten Kudus",
+      "province": "Jawa Tengah",
+      "minimumWage": 2818585,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3320",
+      "name": "Kabupaten Jepara",
+      "province": "Jawa Tengah",
+      "minimumWage": 2756501,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3321",
+      "name": "Kabupaten Demak",
+      "province": "Jawa Tengah",
+      "minimumWage": 3122805,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3322",
+      "name": "Kabupaten Semarang",
+      "province": "Jawa Tengah",
+      "minimumWage": 2940088,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3323",
+      "name": "Kabupaten Temanggung",
+      "province": "Jawa Tengah",
+      "minimumWage": 2397000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3324",
+      "name": "Kabupaten Kendal",
+      "province": "Jawa Tengah",
+      "minimumWage": 2992994,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3325",
+      "name": "Kabupaten Batang",
+      "province": "Jawa Tengah",
+      "minimumWage": 2708520,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3326",
+      "name": "Kabupaten Pekalongan",
+      "province": "Jawa Tengah",
+      "minimumWage": 2633700,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3327",
+      "name": "Kabupaten Pemalang",
+      "province": "Jawa Tengah",
+      "minimumWage": 2433254,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3328",
+      "name": "Kabupaten Tegal",
+      "province": "Jawa Tengah",
+      "minimumWage": 2484162,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3329",
+      "name": "Kabupaten Brebes",
+      "province": "Jawa Tengah",
+      "minimumWage": 2400350.47,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3371",
+      "name": "Kota Magelang",
+      "province": "Jawa Tengah",
+      "minimumWage": 2429285,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3372",
+      "name": "Kota Surakarta",
+      "province": "Jawa Tengah",
+      "minimumWage": 2570000,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3373",
+      "name": "Kota Salatiga",
+      "province": "Jawa Tengah",
+      "minimumWage": 2698273.24,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3374",
+      "name": "Kota Semarang",
+      "province": "Jawa Tengah",
+      "minimumWage": 3701709,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3375",
+      "name": "Kota Pekalongan",
+      "province": "Jawa Tengah",
+      "minimumWage": 2700926,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3376",
+      "name": "Kota Tegal",
+      "province": "Jawa Tengah",
+      "minimumWage": 2526510,
+      "source": "https://jdih.jatengprov.go.id/index.php/inventarisasi-hukum/download/kepgub_100-3-3-1-505_th_2025",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3401",
+      "name": "Kabupaten Kulon Progo",
+      "province": "DI Yogyakarta",
+      "minimumWage": 2504520,
+      "source": "https://www.detik.com/jogja/bisnis/d-8275707/daftar-kenaikan-umk-kota-jogja-dalam-3-tahun-terakhir/amp",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3402",
+      "name": "Kabupaten Bantul",
+      "province": "DI Yogyakarta",
+      "minimumWage": 2509001,
+      "source": "https://www.detik.com/jogja/bisnis/d-8275707/daftar-kenaikan-umk-kota-jogja-dalam-3-tahun-terakhir/amp",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3403",
+      "name": "Kabupaten Gunungkidul",
+      "province": "DI Yogyakarta",
+      "minimumWage": 2468378,
+      "source": "https://www.detik.com/jogja/bisnis/d-8275707/daftar-kenaikan-umk-kota-jogja-dalam-3-tahun-terakhir/amp",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3404",
+      "name": "Kabupaten Sleman",
+      "province": "DI Yogyakarta",
+      "minimumWage": 2624387,
+      "source": "https://www.detik.com/jogja/bisnis/d-8275707/daftar-kenaikan-umk-kota-jogja-dalam-3-tahun-terakhir/amp",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3471",
+      "name": "Kota Yogyakarta",
+      "province": "DI Yogyakarta",
+      "minimumWage": 2827593,
+      "source": "https://www.detik.com/jogja/bisnis/d-8275707/daftar-kenaikan-umk-kota-jogja-dalam-3-tahun-terakhir/amp",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3501",
+      "name": "Kabupaten Pacitan",
+      "province": "Jawa Timur",
+      "minimumWage": 2514892,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3502",
+      "name": "Kabupaten Ponorogo",
+      "province": "Jawa Timur",
+      "minimumWage": 2549876,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3503",
+      "name": "Kabupaten Trenggalek",
+      "province": "Jawa Timur",
+      "minimumWage": 2530313,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3504",
+      "name": "Kabupaten Tulungagung",
+      "province": "Jawa Timur",
+      "minimumWage": 2628190,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3505",
+      "name": "Kabupaten Blitar",
+      "province": "Jawa Timur",
+      "minimumWage": 2567744,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3506",
+      "name": "Kabupaten Kediri",
+      "province": "Jawa Timur",
+      "minimumWage": 2651603,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3507",
+      "name": "Kabupaten Malang",
+      "province": "Jawa Timur",
+      "minimumWage": 3802862,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3508",
+      "name": "Kabupaten Lumajang",
+      "province": "Jawa Timur",
+      "minimumWage": 2578320,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3509",
+      "name": "Kabupaten Jember",
+      "province": "Jawa Timur",
+      "minimumWage": 3012197,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3510",
+      "name": "Kabupaten Banyuwangi",
+      "province": "Jawa Timur",
+      "minimumWage": 2989145,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3511",
+      "name": "Kabupaten Bondowoso",
+      "province": "Jawa Timur",
+      "minimumWage": 2496886,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3512",
+      "name": "Kabupaten Situbondo",
+      "province": "Jawa Timur",
+      "minimumWage": 2483962,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3513",
+      "name": "Kabupaten Probolinggo",
+      "province": "Jawa Timur",
+      "minimumWage": 3164526,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3514",
+      "name": "Kabupaten Pasuruan",
+      "province": "Jawa Timur",
+      "minimumWage": 5187681,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3515",
+      "name": "Kabupaten Sidoarjo",
+      "province": "Jawa Timur",
+      "minimumWage": 5191541,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3516",
+      "name": "Kabupaten Mojokerto",
+      "province": "Jawa Timur",
+      "minimumWage": 5176101,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3517",
+      "name": "Kabupaten Jombang",
+      "province": "Jawa Timur",
+      "minimumWage": 3320770,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3518",
+      "name": "Kabupaten Nganjuk",
+      "province": "Jawa Timur",
+      "minimumWage": 2564627,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3519",
+      "name": "Kabupaten Madiun",
+      "province": "Jawa Timur",
+      "minimumWage": 2553221,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3520",
+      "name": "Kabupaten Magetan",
+      "province": "Jawa Timur",
+      "minimumWage": 2553866,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3521",
+      "name": "Kabupaten Ngawi",
+      "province": "Jawa Timur",
+      "minimumWage": 2556815,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3522",
+      "name": "Kabupaten Bojonegoro",
+      "province": "Jawa Timur",
+      "minimumWage": 2685983,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3523",
+      "name": "Kabupaten Tuban",
+      "province": "Jawa Timur",
+      "minimumWage": 3229092,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3524",
+      "name": "Kabupaten Lamongan",
+      "province": "Jawa Timur",
+      "minimumWage": 3196328,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3525",
+      "name": "Kabupaten Gresik",
+      "province": "Jawa Timur",
+      "minimumWage": 5195401,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3526",
+      "name": "Kabupaten Bangkalan",
+      "province": "Jawa Timur",
+      "minimumWage": 2550274,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3527",
+      "name": "Kabupaten Sampang",
+      "province": "Jawa Timur",
+      "minimumWage": 2484443,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3528",
+      "name": "Kabupaten Pamekasan",
+      "province": "Jawa Timur",
+      "minimumWage": 2528004,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3529",
+      "name": "Kabupaten Sumenep",
+      "province": "Jawa Timur",
+      "minimumWage": 2553688,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3571",
+      "name": "Kota Kediri",
+      "province": "Jawa Timur",
+      "minimumWage": 2742806,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3572",
+      "name": "Kota Blitar",
+      "province": "Jawa Timur",
+      "minimumWage": 2639518,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3573",
+      "name": "Kota Malang",
+      "province": "Jawa Timur",
+      "minimumWage": 3736101,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3574",
+      "name": "Kota Probolinggo",
+      "province": "Jawa Timur",
+      "minimumWage": 3045172,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3575",
+      "name": "Kota Pasuruan",
+      "province": "Jawa Timur",
+      "minimumWage": 3555301,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3576",
+      "name": "Kota Mojokerto",
+      "province": "Jawa Timur",
+      "minimumWage": 3208556,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3577",
+      "name": "Kota Madiun",
+      "province": "Jawa Timur",
+      "minimumWage": 2588794,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3578",
+      "name": "Kota Surabaya",
+      "province": "Jawa Timur",
+      "minimumWage": 5288796,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3579",
+      "name": "Kota Batu",
+      "province": "Jawa Timur",
+      "minimumWage": 3562484,
+      "source": "https://files.jdih.jatimprov.go.id/jdih-prod/uploads/topics/2025kg00350937.pdf",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3601",
+      "name": "Kabupaten Pandeglang",
+      "province": "Banten",
+      "minimumWage": 3360078.06,
+      "source": "https://bantenprov.go.id/berita/temui-buruh-gubernur-andra-soni-tetapkan-ump-banten-2026-naik-674-persen",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3602",
+      "name": "Kabupaten Lebak",
+      "province": "Banten",
+      "minimumWage": 3330010.62,
+      "source": "https://bantenprov.go.id/berita/temui-buruh-gubernur-andra-soni-tetapkan-ump-banten-2026-naik-674-persen",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3603",
+      "name": "Kabupaten Tangerang",
+      "province": "Banten",
+      "minimumWage": 5210377,
+      "source": "https://bantenprov.go.id/berita/temui-buruh-gubernur-andra-soni-tetapkan-ump-banten-2026-naik-674-persen",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3604",
+      "name": "Kabupaten Serang",
+      "province": "Banten",
+      "minimumWage": 5178521.19,
+      "source": "https://bantenprov.go.id/berita/temui-buruh-gubernur-andra-soni-tetapkan-ump-banten-2026-naik-674-persen",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3671",
+      "name": "Kota Tangerang",
+      "province": "Banten",
+      "minimumWage": 5399405.69,
+      "source": "https://bantenprov.go.id/berita/temui-buruh-gubernur-andra-soni-tetapkan-ump-banten-2026-naik-674-persen",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3672",
+      "name": "Kota Cilegon",
+      "province": "Banten",
+      "minimumWage": 5469922.59,
+      "source": "https://bantenprov.go.id/berita/temui-buruh-gubernur-andra-soni-tetapkan-ump-banten-2026-naik-674-persen",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3673",
+      "name": "Kota Serang",
+      "province": "Banten",
+      "minimumWage": 4665927.94,
+      "source": "https://bantenprov.go.id/berita/temui-buruh-gubernur-andra-soni-tetapkan-ump-banten-2026-naik-674-persen",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "3674",
+      "name": "Kota Tangerang Selatan",
+      "province": "Banten",
+      "minimumWage": 5247870,
+      "source": "https://bantenprov.go.id/berita/temui-buruh-gubernur-andra-soni-tetapkan-ump-banten-2026-naik-674-persen",
+      "sourceDate": "2025-12-24",
+      "status": "official"
+    },
+    {
+      "id": "5101",
+      "name": "Kabupaten Jembrana",
+      "province": "Bali",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5102",
+      "name": "Kabupaten Tabanan",
+      "province": "Bali",
+      "minimumWage": 3287678.87,
+      "source": "https://www.balipost.com/news/2025/12/24/515443/UMK-dan-UMSK-2026-di...html",
+      "sourceDate": "2025-12-23",
+      "status": "official"
+    },
+    {
+      "id": "5103",
+      "name": "Kabupaten Badung",
+      "province": "Bali",
+      "minimumWage": 3791002.57,
+      "source": "https://www.balipost.com/news/2025/12/24/515443/UMK-dan-UMSK-2026-di...html",
+      "sourceDate": "2025-12-23",
+      "status": "official"
+    },
+    {
+      "id": "5104",
+      "name": "Kabupaten Gianyar",
+      "province": "Bali",
+      "minimumWage": 3316798.48,
+      "source": "https://www.balipost.com/news/2025/12/24/515443/UMK-dan-UMSK-2026-di...html",
+      "sourceDate": "2025-12-23",
+      "status": "official"
+    },
+    {
+      "id": "5105",
+      "name": "Kabupaten Klungkung",
+      "province": "Bali",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5106",
+      "name": "Kabupaten Bangli",
+      "province": "Bali",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5107",
+      "name": "Kabupaten Karangasem",
+      "province": "Bali",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5108",
+      "name": "Kabupaten Buleleng",
+      "province": "Bali",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5171",
+      "name": "Kota Denpasar",
+      "province": "Bali",
+      "minimumWage": 3499878.78,
+      "source": "https://www.balipost.com/news/2025/12/24/515443/UMK-dan-UMSK-2026-di...html",
+      "sourceDate": "2025-12-23",
+      "status": "official"
+    },
+    {
+      "id": "5201",
+      "name": "Kabupaten Lombok Barat",
+      "province": "Nusa Tenggara Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5202",
+      "name": "Kabupaten Lombok Tengah",
+      "province": "Nusa Tenggara Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5203",
+      "name": "Kabupaten Lombok Timur",
+      "province": "Nusa Tenggara Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5204",
+      "name": "Kabupaten Sumbawa",
+      "province": "Nusa Tenggara Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5205",
+      "name": "Kabupaten Dompu",
+      "province": "Nusa Tenggara Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5206",
+      "name": "Kabupaten Bima",
+      "province": "Nusa Tenggara Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5207",
+      "name": "Kabupaten Sumbawa Barat",
+      "province": "Nusa Tenggara Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5208",
+      "name": "Kabupaten Lombok Utara",
+      "province": "Nusa Tenggara Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5271",
+      "name": "Kota Mataram",
+      "province": "Nusa Tenggara Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5272",
+      "name": "Kota Bima",
+      "province": "Nusa Tenggara Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5301",
+      "name": "Kabupaten Sumba Barat",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5302",
+      "name": "Kabupaten Sumba Timur",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5303",
+      "name": "Kabupaten Kupang",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5304",
+      "name": "Kabupaten Timor Tengah Selatan",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5305",
+      "name": "Kabupaten Timor Tengah Utara",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5306",
+      "name": "Kabupaten Belu",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5307",
+      "name": "Kabupaten Alor",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5308",
+      "name": "Kabupaten Lembata",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5309",
+      "name": "Kabupaten Flores Timur",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5310",
+      "name": "Kabupaten Sikka",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5311",
+      "name": "Kabupaten Ende",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5312",
+      "name": "Kabupaten Ngada",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5313",
+      "name": "Kabupaten Manggarai",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5314",
+      "name": "Kabupaten Rote Ndao",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5315",
+      "name": "Kabupaten Manggarai Barat",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5316",
+      "name": "Kabupaten Sumba Tengah",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5317",
+      "name": "Kabupaten Sumba Barat Daya",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5318",
+      "name": "Kabupaten Nagekeo",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5319",
+      "name": "Kabupaten Manggarai Timur",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5320",
+      "name": "Kabupaten Sabu Raijua",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5321",
+      "name": "Kabupaten Malaka",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "5371",
+      "name": "Kota Kupang",
+      "province": "Nusa Tenggara Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6101",
+      "name": "Kabupaten Sambas",
+      "province": "Kalimantan Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6102",
+      "name": "Kabupaten Bengkayang",
+      "province": "Kalimantan Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6103",
+      "name": "Kabupaten Landak",
+      "province": "Kalimantan Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6104",
+      "name": "Kabupaten Mempawah",
+      "province": "Kalimantan Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6105",
+      "name": "Kabupaten Sanggau",
+      "province": "Kalimantan Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6106",
+      "name": "Kabupaten Ketapang",
+      "province": "Kalimantan Barat",
+      "minimumWage": 3561801,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6107",
+      "name": "Kabupaten Sintang",
+      "province": "Kalimantan Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6108",
+      "name": "Kabupaten Kapuas Hulu",
+      "province": "Kalimantan Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6109",
+      "name": "Kabupaten Sekadau",
+      "province": "Kalimantan Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6110",
+      "name": "Kabupaten Melawi",
+      "province": "Kalimantan Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6111",
+      "name": "Kabupaten Kayong Utara",
+      "province": "Kalimantan Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6112",
+      "name": "Kabupaten Kubu Raya",
+      "province": "Kalimantan Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6171",
+      "name": "Kota Pontianak",
+      "province": "Kalimantan Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6172",
+      "name": "Kota Singkawang",
+      "province": "Kalimantan Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6201",
+      "name": "Kabupaten Kotawaringin Barat",
+      "province": "Kalimantan Tengah",
+      "minimumWage": 3909005.9,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6202",
+      "name": "Kabupaten Kotawaringin Timur",
+      "province": "Kalimantan Tengah",
+      "minimumWage": 3756643.61,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6203",
+      "name": "Kabupaten Kapuas",
+      "province": "Kalimantan Tengah",
+      "minimumWage": 3710096.5,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6204",
+      "name": "Kabupaten Barito Selatan",
+      "province": "Kalimantan Tengah",
+      "minimumWage": 4045059,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6205",
+      "name": "Kabupaten Barito Utara",
+      "province": "Kalimantan Tengah",
+      "minimumWage": 4093071.54,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6206",
+      "name": "Kabupaten Sukamara",
+      "province": "Kalimantan Tengah",
+      "minimumWage": 3912098.21,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6207",
+      "name": "Kabupaten Lamandau",
+      "province": "Kalimantan Tengah",
+      "minimumWage": 3938998,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6208",
+      "name": "Kabupaten Seruyan",
+      "province": "Kalimantan Tengah",
+      "minimumWage": 4051079.97,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6209",
+      "name": "Kabupaten Katingan",
+      "province": "Kalimantan Tengah",
+      "minimumWage": 3729766.91,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6210",
+      "name": "Kabupaten Pulang Pisau",
+      "province": "Kalimantan Tengah",
+      "minimumWage": 3701205,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6211",
+      "name": "Kabupaten Gunung Mas",
+      "province": "Kalimantan Tengah",
+      "minimumWage": 3770716.78,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6212",
+      "name": "Kabupaten Barito Timur",
+      "province": "Kalimantan Tengah",
+      "minimumWage": 3716006,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6213",
+      "name": "Kabupaten Murung Raya",
+      "province": "Kalimantan Tengah",
+      "minimumWage": 3998046,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6271",
+      "name": "Kota Palangka Raya",
+      "province": "Kalimantan Tengah",
+      "minimumWage": 3724677.99,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6301",
+      "name": "Kabupaten Tanah Laut",
+      "province": "Kalimantan Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6302",
+      "name": "Kabupaten Kotabaru",
+      "province": "Kalimantan Selatan",
+      "minimumWage": 3904645,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6303",
+      "name": "Kabupaten Banjar",
+      "province": "Kalimantan Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6304",
+      "name": "Kabupaten Barito Kuala",
+      "province": "Kalimantan Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6305",
+      "name": "Kabupaten Tapin",
+      "province": "Kalimantan Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6306",
+      "name": "Kabupaten Hulu Sungai Selatan",
+      "province": "Kalimantan Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6307",
+      "name": "Kabupaten Hulu Sungai Tengah",
+      "province": "Kalimantan Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6308",
+      "name": "Kabupaten Hulu Sungai Utara",
+      "province": "Kalimantan Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6309",
+      "name": "Kabupaten Tabalong",
+      "province": "Kalimantan Selatan",
+      "minimumWage": 3827935,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6310",
+      "name": "Kabupaten Tanah Bumbu",
+      "province": "Kalimantan Selatan",
+      "minimumWage": 3736000,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6311",
+      "name": "Kabupaten Balangan",
+      "province": "Kalimantan Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6371",
+      "name": "Kota Banjarmasin",
+      "province": "Kalimantan Selatan",
+      "minimumWage": 3855894,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6372",
+      "name": "Kota Banjarbaru",
+      "province": "Kalimantan Selatan",
+      "minimumWage": 3843037.66,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6401",
+      "name": "Kabupaten Paser",
+      "province": "Kalimantan Timur",
+      "minimumWage": 3776998.06,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6402",
+      "name": "Kabupaten Kutai Barat",
+      "province": "Kalimantan Timur",
+      "minimumWage": 4231617.4,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6403",
+      "name": "Kabupaten Kutai Kartanegara",
+      "province": "Kalimantan Timur",
+      "minimumWage": 3991797,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6404",
+      "name": "Kabupaten Kutai Timur",
+      "province": "Kalimantan Timur",
+      "minimumWage": 4067436,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6405",
+      "name": "Kabupaten Berau",
+      "province": "Kalimantan Timur",
+      "minimumWage": 4391337.55,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6409",
+      "name": "Kabupaten Penajam Paser Utara",
+      "province": "Kalimantan Timur",
+      "minimumWage": 4181134,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6411",
+      "name": "Kabupaten Mahakam Hulu",
+      "province": "Kalimantan Timur",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "6471",
+      "name": "Kota Balikpapan",
+      "province": "Kalimantan Timur",
+      "minimumWage": 3856694.43,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6472",
+      "name": "Kota Samarinda",
+      "province": "Kalimantan Timur",
+      "minimumWage": 3983882,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6474",
+      "name": "Kota Bontang",
+      "province": "Kalimantan Timur",
+      "minimumWage": 3799480,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6501",
+      "name": "Kabupaten Malinau",
+      "province": "Kalimantan Utara",
+      "minimumWage": 4040073,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6502",
+      "name": "Kabupaten Bulungan",
+      "province": "Kalimantan Utara",
+      "minimumWage": 3900396,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6503",
+      "name": "Kabupaten Tana Tidung",
+      "province": "Kalimantan Utara",
+      "minimumWage": 3870800,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6504",
+      "name": "Kabupaten Nunukan",
+      "province": "Kalimantan Utara",
+      "minimumWage": 3845251.23,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "6571",
+      "name": "Kota Tarakan",
+      "province": "Kalimantan Utara",
+      "minimumWage": 4742169,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "7101",
+      "name": "Kabupaten Bolaang Mongondow",
+      "province": "Sulawesi Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7102",
+      "name": "Kabupaten Minahasa",
+      "province": "Sulawesi Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7103",
+      "name": "Kabupaten Kepulauan Sangihe",
+      "province": "Sulawesi Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7104",
+      "name": "Kabupaten Kepulauan Talaud",
+      "province": "Sulawesi Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7105",
+      "name": "Kabupaten Minahasa Selatan",
+      "province": "Sulawesi Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7106",
+      "name": "Kabupaten Minahasa Utara",
+      "province": "Sulawesi Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7107",
+      "name": "Kabupaten Bolaang Mongondow Utara",
+      "province": "Sulawesi Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7108",
+      "name": "Kabupaten Kepulauan Siau Tagulandang Biaro",
+      "province": "Sulawesi Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7109",
+      "name": "Kabupaten Minahasa Tenggara",
+      "province": "Sulawesi Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7110",
+      "name": "Kabupaten Bolaang Mongondow Selatan",
+      "province": "Sulawesi Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7111",
+      "name": "Kabupaten Bolaang Mongondow Timur",
+      "province": "Sulawesi Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7171",
+      "name": "Kota Manado",
+      "province": "Sulawesi Utara",
+      "minimumWage": 4022017,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "7172",
+      "name": "Kota Bitung",
+      "province": "Sulawesi Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7173",
+      "name": "Kota Tomohon",
+      "province": "Sulawesi Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7174",
+      "name": "Kota Kotamobagu",
+      "province": "Sulawesi Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7201",
+      "name": "Kabupaten Banggai Kepulauan",
+      "province": "Sulawesi Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7202",
+      "name": "Kabupaten Banggai",
+      "province": "Sulawesi Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7203",
+      "name": "Kabupaten Morowali",
+      "province": "Sulawesi Tengah",
+      "minimumWage": 4223000,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "7204",
+      "name": "Kabupaten Poso",
+      "province": "Sulawesi Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7205",
+      "name": "Kabupaten Donggala",
+      "province": "Sulawesi Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7206",
+      "name": "Kabupaten Tolitoli",
+      "province": "Sulawesi Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7207",
+      "name": "Kabupaten Buol",
+      "province": "Sulawesi Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7208",
+      "name": "Kabupaten Parigi Moutong",
+      "province": "Sulawesi Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7209",
+      "name": "Kabupaten Tojo Una-Una",
+      "province": "Sulawesi Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7210",
+      "name": "Kabupaten Sigi",
+      "province": "Sulawesi Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7211",
+      "name": "Kabupaten Banggai Laut",
+      "province": "Sulawesi Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7212",
+      "name": "Kabupaten Morowali Utara",
+      "province": "Sulawesi Tengah",
+      "minimumWage": 4408209,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "7271",
+      "name": "Kota Palu",
+      "province": "Sulawesi Tengah",
+      "minimumWage": 3619466.72,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "7301",
+      "name": "Kabupaten Kepulauan Selayar",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7302",
+      "name": "Kabupaten Bulukumba",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7303",
+      "name": "Kabupaten Bantaeng",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7304",
+      "name": "Kabupaten Jeneponto",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7305",
+      "name": "Kabupaten Takalar",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7306",
+      "name": "Kabupaten Gowa",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7307",
+      "name": "Kabupaten Sinjai",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7308",
+      "name": "Kabupaten Maros",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7309",
+      "name": "Kabupaten Pangkajene dan Kepulauan",
+      "province": "Sulawesi Selatan",
+      "minimumWage": 4032248,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "7310",
+      "name": "Kabupaten Barru",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7311",
+      "name": "Kabupaten Bone",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7312",
+      "name": "Kabupaten Soppeng",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7313",
+      "name": "Kabupaten Wajo",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7314",
+      "name": "Kabupaten Sidenreng Rappang",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7315",
+      "name": "Kabupaten Pinrang",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7316",
+      "name": "Kabupaten Enrekang",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7317",
+      "name": "Kabupaten Luwu",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7318",
+      "name": "Kabupaten Tana Toraja",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7322",
+      "name": "Kabupaten Luwu Utara",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7325",
+      "name": "Kabupaten Luwu Timur",
+      "province": "Sulawesi Selatan",
+      "minimumWage": 3961166,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "7326",
+      "name": "Kabupaten Toraja Utara",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7371",
+      "name": "Kota Makassar",
+      "province": "Sulawesi Selatan",
+      "minimumWage": 4148179,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "7372",
+      "name": "Kota Parepare",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7373",
+      "name": "Kota Palopo",
+      "province": "Sulawesi Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7401",
+      "name": "Kabupaten Buton",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7402",
+      "name": "Kabupaten Muna",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7403",
+      "name": "Kabupaten Konawe",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7404",
+      "name": "Kabupaten Kolaka",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": 3688130.26,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "7405",
+      "name": "Kabupaten Konawe Selatan",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7406",
+      "name": "Kabupaten Bombana",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7407",
+      "name": "Kabupaten Wakatobi",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7408",
+      "name": "Kabupaten Kolaka Utara",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7409",
+      "name": "Kabupaten Buton Utara",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7410",
+      "name": "Kabupaten Konawe Utara",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": 3510505.7,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "7411",
+      "name": "Kabupaten Kolaka Timur",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7412",
+      "name": "Kabupaten Konawe Kepulauan",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7413",
+      "name": "Kabupaten Muna Barat",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7414",
+      "name": "Kabupaten Buton Tengah",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7415",
+      "name": "Kabupaten Buton Selatan",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7471",
+      "name": "Kota Kendari",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": 3516070.42,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "7472",
+      "name": "Kota Baubau",
+      "province": "Sulawesi Tenggara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7501",
+      "name": "Kabupaten Boalemo",
+      "province": "Gorontalo",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7502",
+      "name": "Kabupaten Gorontalo",
+      "province": "Gorontalo",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7503",
+      "name": "Kabupaten Pohuwato",
+      "province": "Gorontalo",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7504",
+      "name": "Kabupaten Bone Bolango",
+      "province": "Gorontalo",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7505",
+      "name": "Kabupaten Gorontalo Utara",
+      "province": "Gorontalo",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7571",
+      "name": "Kota Gorontalo",
+      "province": "Gorontalo",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7601",
+      "name": "Kabupaten Majene",
+      "province": "Sulawesi Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7602",
+      "name": "Kabupaten Polewali Mandar",
+      "province": "Sulawesi Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7603",
+      "name": "Kabupaten Mamasa",
+      "province": "Sulawesi Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7604",
+      "name": "Kabupaten Mamuju",
+      "province": "Sulawesi Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "7605",
+      "name": "Kabupaten Pasangkayu",
+      "province": "Sulawesi Barat",
+      "minimumWage": 3564798,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "7606",
+      "name": "Kabupaten Mamuju Tengah",
+      "province": "Sulawesi Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8101",
+      "name": "Kabupaten Kepulauan Tanimbar",
+      "province": "Maluku",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8102",
+      "name": "Kabupaten Maluku Tenggara",
+      "province": "Maluku",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8103",
+      "name": "Kabupaten Maluku Tengah",
+      "province": "Maluku",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8104",
+      "name": "Kabupaten Buru",
+      "province": "Maluku",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8105",
+      "name": "Kabupaten Kepulauan Aru",
+      "province": "Maluku",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8106",
+      "name": "Kabupaten Seram Bagian Barat",
+      "province": "Maluku",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8107",
+      "name": "Kabupaten Seram Bagian Timur",
+      "province": "Maluku",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8108",
+      "name": "Kabupaten Maluku Barat Daya",
+      "province": "Maluku",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8109",
+      "name": "Kabupaten Buru Selatan",
+      "province": "Maluku",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8171",
+      "name": "Kota Ambon",
+      "province": "Maluku",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8172",
+      "name": "Kota Tual",
+      "province": "Maluku",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8201",
+      "name": "Kabupaten Halmahera Barat",
+      "province": "Maluku Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8202",
+      "name": "Kabupaten Halmahera Tengah",
+      "province": "Maluku Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8203",
+      "name": "Kabupaten Kepulauan Sula",
+      "province": "Maluku Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8204",
+      "name": "Kabupaten Halmahera Selatan",
+      "province": "Maluku Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8205",
+      "name": "Kabupaten Halmahera Utara",
+      "province": "Maluku Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8206",
+      "name": "Kabupaten Halmahera Timur",
+      "province": "Maluku Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8207",
+      "name": "Kabupaten Pulau Morotai",
+      "province": "Maluku Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8208",
+      "name": "Kabupaten Pulau Taliabu",
+      "province": "Maluku Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "8271",
+      "name": "Kota Ternate",
+      "province": "Maluku Utara",
+      "minimumWage": 3599562,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "8272",
+      "name": "Kota Tidore Kepulauan",
+      "province": "Maluku Utara",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9101",
+      "name": "Kabupaten Fakfak",
+      "province": "Papua Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9102",
+      "name": "Kabupaten Kaimana",
+      "province": "Papua Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9103",
+      "name": "Kabupaten Teluk Wondama",
+      "province": "Papua Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9104",
+      "name": "Kabupaten Teluk Bintuni",
+      "province": "Papua Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9105",
+      "name": "Kabupaten Manokwari",
+      "province": "Papua Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9111",
+      "name": "Kabupaten Manokwari Selatan",
+      "province": "Papua Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9112",
+      "name": "Kabupaten Pegunungan Arfak",
+      "province": "Papua Barat",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9201",
+      "name": "Kabupaten Raja Ampat",
+      "province": "Papua Barat Daya",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9202",
+      "name": "Kabupaten Sorong",
+      "province": "Papua Barat Daya",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9203",
+      "name": "Kabupaten Sorong Selatan",
+      "province": "Papua Barat Daya",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9204",
+      "name": "Kabupaten Maybrat",
+      "province": "Papua Barat Daya",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9205",
+      "name": "Kabupaten Tambrauw",
+      "province": "Papua Barat Daya",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9271",
+      "name": "Kota Sorong",
+      "province": "Papua Barat Daya",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9403",
+      "name": "Kabupaten Jayapura",
+      "province": "Papua",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9408",
+      "name": "Kabupaten Kepulauan Yapen",
+      "province": "Papua",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9409",
+      "name": "Kabupaten Biak Numfor",
+      "province": "Papua",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9419",
+      "name": "Kabupaten Sarmi",
+      "province": "Papua",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9420",
+      "name": "Kabupaten Keerom",
+      "province": "Papua",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9426",
+      "name": "Kabupaten Waropen",
+      "province": "Papua",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9427",
+      "name": "Kabupaten Supiori",
+      "province": "Papua",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9428",
+      "name": "Kabupaten Mamberamo Raya",
+      "province": "Papua",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9471",
+      "name": "Kota Jayapura",
+      "province": "Papua",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9501",
+      "name": "Kabupaten Merauke",
+      "province": "Papua Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9502",
+      "name": "Kabupaten Boven Digoel",
+      "province": "Papua Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9503",
+      "name": "Kabupaten Mappi",
+      "province": "Papua Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9504",
+      "name": "Kabupaten Asmat",
+      "province": "Papua Selatan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9601",
+      "name": "Kabupaten Mimika",
+      "province": "Papua Tengah",
+      "minimumWage": 5005678,
+      "source": "https://jdih.kemnaker.go.id/asset/data_puu/2026pmnaker018.pdf",
+      "sourceDate": "2026-12-04",
+      "status": "official"
+    },
+    {
+      "id": "9602",
+      "name": "Kabupaten Dogiyai",
+      "province": "Papua Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9603",
+      "name": "Kabupaten Deiyai",
+      "province": "Papua Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9604",
+      "name": "Kabupaten Nabire",
+      "province": "Papua Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9605",
+      "name": "Kabupaten Paniai",
+      "province": "Papua Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9606",
+      "name": "Kabupaten Intan Jaya",
+      "province": "Papua Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9607",
+      "name": "Kabupaten Puncak",
+      "province": "Papua Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9608",
+      "name": "Kabupaten Puncak Jaya",
+      "province": "Papua Tengah",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9701",
+      "name": "Kabupaten Nduga",
+      "province": "Papua Pegunungan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9702",
+      "name": "Kabupaten Jayawijaya",
+      "province": "Papua Pegunungan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9703",
+      "name": "Kabupaten Lanny Jaya",
+      "province": "Papua Pegunungan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9704",
+      "name": "Kabupaten Tolikara",
+      "province": "Papua Pegunungan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9705",
+      "name": "Kabupaten Mamberamo Tengah",
+      "province": "Papua Pegunungan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9706",
+      "name": "Kabupaten Yalimo",
+      "province": "Papua Pegunungan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9707",
+      "name": "Kabupaten Yahukimo",
+      "province": "Papua Pegunungan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    },
+    {
+      "id": "9708",
+      "name": "Kabupaten Pegunungan Bintang",
+      "province": "Papua Pegunungan",
+      "minimumWage": null,
+      "source": null,
+      "sourceDate": null,
+      "status": "unavailable"
+    }
+  ]
+}
