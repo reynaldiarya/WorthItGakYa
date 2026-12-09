@@ -1,7 +1,7 @@
 import { ArrowRight, Info, Plus, Trash2 } from 'lucide-react';
 
 import { getProfileCosts } from '../lib/data';
-import { profiles, provinceKey } from '../lib/data-schema';
+import { profiles } from '../lib/data-schema';
 import {
   expenseFields,
   manualLocation,
@@ -12,6 +12,7 @@ import {
 } from '../lib/decision';
 import { formatNumber, rupiah } from '../lib/format';
 import { CriterionValue } from './CriterionValue';
+import { LocationField } from './LocationField';
 import { OfferSummary } from './OfferSummary';
 import { CardHeading, DataBadge, InputField, SelectField, SourceLink } from './ui';
 
@@ -52,11 +53,6 @@ export function Alternatives({
   const manualCriteria = criteria.filter(({ kind }) => kind !== 'remaining');
   const source = rows.entry && rows.entry.status !== 'unavailable' ? rows.entry : null;
   const hasErrors = Object.keys(errors).some((key) => key.startsWith(`offer-${active.id}-`));
-  const selectedRegion = catalog.locations.has(active.regionId)
-    ? active.regionId
-    : active.regionId === manualLocation
-      ? manualLocation
-      : '';
 
   function handleTabs(event: KeyboardEvent<HTMLButtonElement>, index: number) {
     const destinations: Record<string, number> = {
@@ -165,31 +161,14 @@ export function Alternatives({
                   onChange={(event) => onUpdate({ name: event.target.value })}
                 />
                 <div className="grid gap-4 sm:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
-                  <SelectField
+                  <LocationField
+                    key={active.id}
                     id={id('regionId')}
-                    label="Kota / kabupaten"
-                    value={selectedRegion}
+                    locations={catalog.cities}
+                    value={active.regionId}
                     error={errors[id('regionId')]}
-                    required
-                    onChange={(event) => onUpdate({ regionId: event.target.value, manualWage: '' })}
-                  >
-                    <option value="">Pilih kota atau kabupaten</option>
-                    <option value={manualLocation}>Masukkan lokasi lain</option>
-                    {catalog.provinces.map((province) => {
-                      const cities = catalog.cities.filter(
-                        (city) => provinceKey(city.province) === provinceKey(province)
-                      );
-                      return cities.length ? (
-                        <optgroup key={province} label={province}>
-                          {cities.map((city) => (
-                            <option key={city.id} value={city.id}>
-                              {city.name}
-                            </option>
-                          ))}
-                        </optgroup>
-                      ) : null;
-                    })}
-                  </SelectField>
+                    onChange={(regionId) => onUpdate({ regionId, manualWage: '' })}
+                  />
                   <SelectField
                     id={id('year')}
                     label="Tahun acuan UMK"

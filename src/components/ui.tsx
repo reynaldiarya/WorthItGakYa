@@ -13,7 +13,7 @@ type FieldProps = {
   error?: string;
 };
 
-function Field({ id, label, hint, error, children }: FieldProps & { children: ReactNode }) {
+export function Field({ id, label, hint, error, children }: FieldProps & { children: ReactNode }) {
   return (
     <div className="min-w-0 space-y-1.5">
       <label className="field-label" htmlFor={id}>
@@ -34,7 +34,7 @@ function Field({ id, label, hint, error, children }: FieldProps & { children: Re
   );
 }
 
-function fieldAttributes(id: string, hint: ReactNode, error?: string) {
+export function fieldAttributes(id: string, hint: ReactNode, error?: string) {
   return {
     id,
     'aria-invalid': error ? true : undefined,
