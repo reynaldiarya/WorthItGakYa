@@ -14,7 +14,7 @@
     "test": "vitest run",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "format": "prettier . --write",
+    "format": "prettier ./src --write",
     "validate:data": "tsx scripts/validate-data.ts",
     "import:umk": "tsx scripts/import-umk.ts"
   },

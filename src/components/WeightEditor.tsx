@@ -1,12 +1,18 @@
 import { ArrowLeft, ArrowRight, ChevronDown, Plus, Trash2 } from 'lucide-react';
 
-import { criterionFieldId, offerName, parseNumber } from '../lib/decision';
+import { criterionFieldId, isAutomaticCriterion, offerName, parseNumber } from '../lib/decision';
 import { formatNumber } from '../lib/format';
 import { normalizeWeights } from '../lib/saw';
 import { CriterionValue } from './CriterionValue';
 import { CardHeading, InputField, SelectField } from './ui';
 
 import type { Decision, Errors, Criterion } from '../lib/decision';
+
+const automaticDescriptions = {
+  remaining: 'Dihitung otomatis dari pendapatan dan pengeluaran bulanan.',
+  workDays: 'Dihitung otomatis dari jumlah hari kerja per minggu.',
+  workHours: 'Dihitung otomatis dari total jam kerja per minggu.',
+} as const;
 
 type Props = {
   decision: Decision;
@@ -112,7 +118,7 @@ export function WeightEditor({
                         maxLength={24}
                         error={errors[field('unit')]}
                         required
-                        readOnly={kind === 'remaining'}
+                        readOnly={isAutomaticCriterion(kind)}
                         onChange={(event) => onUpdateCriterion(id, { unit: event.target.value })}
                       />
                       <InputField
@@ -139,9 +145,9 @@ export function WeightEditor({
                         </button>
                       </div>
                     </div>
-                    {kind === 'remaining' ? (
+                    {kind === 'remaining' || kind === 'workDays' || kind === 'workHours' ? (
                       <p className="mt-3 text-xs font-medium text-muted">
-                        Dihitung otomatis dari pendapatan dan pengeluaran bulanan.
+                        {automaticDescriptions[kind]}
                       </p>
                     ) : (
                       <details className="group mt-0.5">

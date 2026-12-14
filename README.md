@@ -62,7 +62,7 @@ Adjust scoring settings in the app. Vite loads the reference datasets from JSON 
 
 | Setting                   | Description                                                 | Default                                                                                                |
 | ------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| Criterion weights         | Control how much each criterion contributes to the score.   | 35, 20, 15, 10, 10, and 10, in the order of the built-in criteria.                                     |
+| Criterion weights         | Control how much each criterion contributes to the score.   | 30, 10, 10, 15, 10, 10, 10, and 5, in the order of the built-in criteria.                              |
 | Recommendation thresholds | Set the minimum scores for considering and taking an offer. | 50 for considering an offer and 75 for taking it.                                                      |
 | Wage reference year       | Select a reference year for each offer.                     | The current year if available, the latest available earlier year, or the earliest year in the catalog. |
 | Reference datasets        | Add annual UMK data and update UMP or living cost records.  | JSON files under `src/data/`.                                                                          |

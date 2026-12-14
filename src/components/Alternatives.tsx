@@ -1,9 +1,12 @@
 import { ArrowRight, Info, Plus, Trash2 } from 'lucide-react';
+import { useState } from 'react';
 
 import { getProfileCosts } from '../lib/data';
 import { profiles } from '../lib/data-schema';
 import {
   expenseFields,
+  getWorkSchedule,
+  isAutomaticCriterion,
   manualLocation,
   maxOffers,
   minOffers,
@@ -34,6 +37,28 @@ type Props = {
 };
 
 const profileLabels = { budget: 'Hemat', normal: 'Normal', comfortable: 'Nyaman' } as const;
+const workDayOptions = [
+  { value: '5', label: '5 hari' },
+  { value: '6', label: '6 hari' },
+  { value: 'custom', label: 'Lainnya' },
+] as const;
+const hourPresetsByDays: Record<string, readonly { value: string; label: string }[]> = {
+  '5': [
+    { value: '35', label: '35 jam (7/hari)' },
+    { value: '40', label: '40 jam (8/hari)' },
+    { value: '45', label: '45 jam (9/hari)' },
+  ],
+  '6': [
+    { value: '40', label: '40 jam (UU)' },
+    { value: '42', label: '42 jam (7/hari)' },
+    { value: '48', label: '48 jam (8/hari)' },
+  ],
+};
+const defaultHourPresets = [
+  { value: '35', label: '35 jam' },
+  { value: '40', label: '40 jam' },
+  { value: '48', label: '48 jam' },
+] as const;
 
 export function Alternatives({
   catalog,
@@ -47,10 +72,16 @@ export function Alternatives({
   onUpdate,
   onNext,
 }: Props) {
+  const [customWorkDays, setCustomWorkDays] = useState<Record<string, boolean>>({});
   const id = (key: string) => offerFieldId(active.id, key);
   const currentIndex = offers.findIndex((offer) => offer.id === active.id);
   const rows = getProfileCosts(catalog, active.regionId, active.profile);
-  const manualCriteria = criteria.filter(({ kind }) => kind !== 'remaining');
+  const manualCriteria = criteria.filter(({ kind }) => !isAutomaticCriterion(kind));
+  const schedule = getWorkSchedule(active);
+  const isCustomDays =
+    Boolean(customWorkDays[active.id]) || (active.workDays !== '5' && active.workDays !== '6');
+  const selectedDayMode = isCustomDays ? 'custom' : active.workDays;
+  const hourPresets = hourPresetsByDays[active.workDays.trim()] ?? defaultHourPresets;
   const source = rows.entry && rows.entry.status !== 'unavailable' ? rows.entry : null;
   const hasErrors = Object.keys(errors).some((key) => key.startsWith(`offer-${active.id}-`));
 
@@ -250,6 +281,113 @@ export function Alternatives({
                     inputMode="decimal"
                     value={active.allowance}
                     onChange={(event) => onUpdate({ allowance: event.target.value })}
+                  />
+                </div>
+              </div>
+              <div className="mt-5 border-t border-line pt-4">
+                <h4 className="mb-3 text-sm font-extrabold">Jadwal kerja</h4>
+                <div className="grid gap-4 sm:grid-cols-2">
+                  <div className="space-y-3">
+                    <fieldset>
+                      <legend className="field-label mb-2">Hari kerja per minggu</legend>
+                      <div className="grid w-full grid-cols-3 gap-1 rounded-lg border border-line bg-subtle p-1">
+                        {workDayOptions.map(({ value, label }) => (
+                          <label key={value} className="cursor-pointer">
+                            <input
+                              className="peer sr-only"
+                              type="radio"
+                              name={id('workDaysPreset')}
+                              value={value}
+                              checked={selectedDayMode === value}
+                              onChange={() => {
+                                if (value === 'custom') {
+                                  setCustomWorkDays((current) => ({
+                                    ...current,
+                                    [active.id]: true,
+                                  }));
+                                } else {
+                                  setCustomWorkDays((current) => ({
+                                    ...current,
+                                    [active.id]: false,
+                                  }));
+                                  onUpdate({ workDays: value });
+                                }
+                              }}
+                            />
+                            <span className="grid min-h-10 place-items-center rounded-md border border-transparent px-1 text-center text-xs font-bold text-muted peer-checked:border-control-line peer-checked:bg-panel peer-checked:text-good peer-focus-visible:outline-2 peer-focus-visible:outline-offset-1 peer-focus-visible:outline-accent sm:text-sm">
+                              {label}
+                            </span>
+                          </label>
+                        ))}
+                      </div>
+                    </fieldset>
+                    {isCustomDays ? (
+                      <InputField
+                        id={id('workDays')}
+                        label="Jumlah hari kerja"
+                        suffix="hari"
+                        placeholder="5"
+                        error={errors[id('workDays')]}
+                        type="number"
+                        min={1}
+                        max={7}
+                        step="any"
+                        inputMode="decimal"
+                        value={active.workDays}
+                        required
+                        onChange={(event) => onUpdate({ workDays: event.target.value })}
+                      />
+                    ) : (
+                      <p className="text-xs leading-relaxed text-muted">
+                        {active.workDays === '5'
+                          ? 'Umumnya Senin–Jumat (2 hari libur).'
+                          : 'Umumnya Senin–Sabtu (1 hari libur).'}
+                      </p>
+                    )}
+                  </div>
+                  <InputField
+                    id={id('workHours')}
+                    label="Jam kerja per minggu"
+                    suffix="jam"
+                    placeholder="40"
+                    error={errors[id('workHours')]}
+                    type="number"
+                    min={0.5}
+                    max={168}
+                    step="any"
+                    inputMode="decimal"
+                    value={active.workHours}
+                    required
+                    onChange={(event) => onUpdate({ workHours: event.target.value })}
+                    hint={
+                      <div className="space-y-1.5 pt-0.5">
+                        <div className="flex flex-wrap gap-1.5">
+                          {hourPresets.map(({ value, label }) => {
+                            const selected = active.workHours.trim() === value;
+                            return (
+                              <button
+                                key={value}
+                                type="button"
+                                onClick={() => onUpdate({ workHours: value })}
+                                className={`rounded-md border px-2 py-1 text-xs font-semibold ${
+                                  selected
+                                    ? 'border-good/40 bg-mint text-good'
+                                    : 'border-line bg-subtle text-muted hover:text-ink'
+                                }`}
+                              >
+                                {label}
+                              </button>
+                            );
+                          })}
+                        </div>
+                        {schedule.dailyHours !== null && schedule.monthlyHours !== null && (
+                          <p>
+                            Rata-rata {formatNumber(schedule.dailyHours)} jam/hari · ±
+                            {formatNumber(schedule.monthlyHours)} jam/bulan
+                          </p>
+                        )}
+                      </div>
+                    }
                   />
                 </div>
               </div>

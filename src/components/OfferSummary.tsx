@@ -21,7 +21,10 @@ export function OfferSummary({
   errors: Errors;
   onUpdate: (patch: Partial<Offer>) => void;
 }) {
-  const { income, totalCost, remaining } = getFinance(catalog, offer);
+  const { income, totalCost, remaining, workDays, workHours, hourlyIncome } = getFinance(
+    catalog,
+    offer
+  );
   const city = getOfferCity(catalog, offer);
   const reference = getOfferWage(catalog, offer);
   const trend = getUmkTrend(catalog, offer.regionId);
@@ -51,6 +54,20 @@ export function OfferSummary({
           <div className="flex flex-wrap items-center justify-between gap-x-2">
             <dt className="text-muted">Total biaya hidup</dt>
             <dd className="font-bold tabular-nums">{rupiah(totalCost)}</dd>
+          </div>
+          <div className="flex flex-wrap items-center justify-between gap-x-2">
+            <dt className="text-muted">Jadwal kerja</dt>
+            <dd className="font-bold tabular-nums">
+              {workDays !== null && workHours !== null
+                ? `${formatNumber(workDays)} hari · ${formatNumber(workHours)} jam/minggu`
+                : '-'}
+            </dd>
+          </div>
+          <div className="flex flex-wrap items-center justify-between gap-x-2">
+            <dt className="text-muted">Pendapatan per jam</dt>
+            <dd className="font-bold tabular-nums">
+              {hourlyIncome !== null ? `${rupiah(hourlyIncome)}/jam` : '-'}
+            </dd>
           </div>
         </dl>
         {deficit && (

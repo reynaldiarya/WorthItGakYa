@@ -199,6 +199,13 @@ export function Results({
               <div className="min-w-0">
                 <p className="font-extrabold wrap-anywhere">{name}</p>
                 <p className="mt-0.5 text-sm wrap-anywhere text-muted">{city}</p>
+                {finance.workDays !== null && finance.workHours !== null && (
+                  <p className="mt-0.5 text-xs text-muted tabular-nums">
+                    {formatNumber(finance.workDays)} hari · {formatNumber(finance.workHours)}{' '}
+                    jam/minggu
+                    {finance.hourlyIncome !== null ? ` · ${rupiah(finance.hourlyIncome)}/jam` : ''}
+                  </p>
+                )}
               </div>
               <div className="col-start-2 min-w-0 sm:col-start-auto">
                 <p className="text-xs font-semibold text-muted">Sisa uang bulanan</p>

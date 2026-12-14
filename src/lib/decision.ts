@@ -29,6 +29,8 @@ const offerSchema = z.object({
   manualWage: draftNumber,
   salary: draftNumber,
   allowance: draftNumber,
+  workDays: draftNumber.default('5'),
+  workHours: draftNumber.default('40'),
   profile: z.enum(profiles),
   expenses: z.object({
     rent: draftNumber,
@@ -46,8 +48,11 @@ const criterionSchema = z.object({
   type: z.enum(criterionTypes),
   unit: z.string(),
   weight: draftNumber,
-  kind: z.enum(['remaining', 'rating', 'number']),
+  kind: z.enum(['remaining', 'workDays', 'workHours', 'rating', 'number']),
 });
+
+export const isAutomaticCriterion = (kind: Criterion['kind']) =>
+  kind === 'remaining' || kind === 'workDays' || kind === 'workHours';
 
 const uniqueIds = (items: { id: string }[]) =>
   new Set(items.map(({ id }) => id)).size === items.length;
@@ -65,21 +70,37 @@ export type Decision = z.infer<typeof decisionSchema>;
 export type Step = Decision['step'];
 export type Errors = Record<string, string>;
 
-const defaultCriteria: readonly Criterion[] = [
+export const defaultCriteria: readonly Criterion[] = [
   {
     id: 'remaining',
     name: 'Sisa uang bulanan',
     type: 'benefit',
     unit: 'Rp',
-    weight: '35',
+    weight: '30',
     kind: 'remaining',
+  },
+  {
+    id: 'workHours',
+    name: 'Jam kerja per minggu',
+    type: 'cost',
+    unit: 'jam/minggu',
+    weight: '10',
+    kind: 'workHours',
+  },
+  {
+    id: 'workDays',
+    name: 'Hari kerja per minggu',
+    type: 'cost',
+    unit: 'hari/minggu',
+    weight: '10',
+    kind: 'workDays',
   },
   {
     id: 'career',
     name: 'Jenjang karier / peluang belajar',
     type: 'benefit',
     unit: 'skala 1-5',
-    weight: '20',
+    weight: '15',
     kind: 'rating',
   },
   {
@@ -87,7 +108,7 @@ const defaultCriteria: readonly Criterion[] = [
     name: 'Work-life balance',
     type: 'benefit',
     unit: 'skala 1-5',
-    weight: '15',
+    weight: '10',
     kind: 'rating',
   },
   {
@@ -111,10 +132,12 @@ const defaultCriteria: readonly Criterion[] = [
     name: 'Waktu tempuh ke keluarga',
     type: 'cost',
     unit: 'menit',
-    weight: '10',
+    weight: '5',
     kind: 'number',
   },
 ];
+
+export const weeksPerMonth = 52 / 12;
 
 export function newOffer(id: string, year: number): Offer {
   return {
@@ -127,6 +150,8 @@ export function newOffer(id: string, year: number): Offer {
     manualWage: '',
     salary: '',
     allowance: '',
+    workDays: '5',
+    workHours: '40',
     profile: 'normal',
     expenses: { rent: '', food: '', transport: '', homeTrips: '', other: '' },
     values: {},
@@ -166,6 +191,18 @@ const optionalNumber = (value: string) => (value.trim() ? parseNumber(value) : 0
 const amountOrNull = (value: number | null) => (value !== null && value >= 0 ? value : null);
 const roundRupiah = (value: number) => Math.round(value * 100) / 100;
 
+export function getWorkSchedule(offer: Pick<Offer, 'workDays' | 'workHours'>) {
+  const rawDays = parseNumber(offer.workDays);
+  const rawHours = parseNumber(offer.workHours);
+  const workDays = rawDays !== null && rawDays > 0 && rawDays <= 7 ? rawDays : null;
+  const maxHours = workDays !== null ? workDays * 24 : 168;
+  const workHours = rawHours !== null && rawHours > 0 && rawHours <= maxHours ? rawHours : null;
+  const dailyHours =
+    workDays !== null && workHours !== null ? roundRupiah(workHours / workDays) : null;
+  const monthlyHours = workHours !== null ? roundRupiah(workHours * weeksPerMonth) : null;
+  return { workDays, workHours, dailyHours, monthlyHours };
+}
+
 export function getFinance(catalog: Catalog, offer: Offer) {
   const reference = getProfileCosts(catalog, offer.regionId, offer.profile);
   const costs = expenseFields.map(({ key, label, fromProfile }) => {
@@ -180,7 +217,12 @@ export function getFinance(catalog: Catalog, offer: Offer) {
     ? null
     : roundRupiah(costs.reduce((total, { amount }) => total + (amount ?? 0), 0));
   const remaining = income !== null && totalCost !== null ? roundRupiah(income - totalCost) : null;
-  return { salary, allowance, income, totalCost, remaining, costs };
+  const schedule = getWorkSchedule(offer);
+  const hourlyIncome =
+    income !== null && schedule.workHours !== null
+      ? Math.round(income / (schedule.workHours * weeksPerMonth))
+      : null;
+  return { salary, allowance, income, totalCost, remaining, costs, ...schedule, hourlyIncome };
 }
 
 export function getOfferWage(catalog: Catalog, offer: Offer) {
@@ -222,6 +264,22 @@ export function validateOffer(
   }
   check('salary', numberError(offer.salary));
   check('allowance', numberError(offer.allowance, true));
+  const workDaysError = numberError(offer.workDays);
+  const workDaysValue = parseNumber(offer.workDays);
+  if (workDaysError) {
+    check('workDays', workDaysError);
+  } else if (workDaysValue !== null && (workDaysValue <= 0 || workDaysValue > 7)) {
+    check('workDays', 'Isi antara 1 sampai 7 hari per minggu.');
+  }
+  const workHoursError = numberError(offer.workHours);
+  const workHoursValue = parseNumber(offer.workHours);
+  const validDays = workDaysValue !== null && workDaysValue > 0 && workDaysValue <= 7;
+  const maxWeeklyHours = validDays ? roundRupiah(workDaysValue * 24) : 168;
+  if (workHoursError) {
+    check('workHours', workHoursError);
+  } else if (workHoursValue !== null && (workHoursValue <= 0 || workHoursValue > maxWeeklyHours)) {
+    check('workHours', `Isi antara lebih dari 0 sampai ${maxWeeklyHours} jam per minggu.`);
+  }
   if (!getOfferWage(catalog, offer)) {
     check('manualWage', numberError(offer.manualWage, true));
   }
@@ -230,7 +288,7 @@ export function validateOffer(
     check(key, numberError(offer.expenses[key], !fromProfile || costs[key] !== null));
   }
   for (const { id, kind } of criteria) {
-    if (kind === 'remaining') continue;
+    if (isAutomaticCriterion(kind)) continue;
     const raw = offer.values[id] ?? '';
     const value = parseNumber(raw);
     const error = numberError(raw);
@@ -269,6 +327,13 @@ export function validateSettings({ criteria, thresholds }: Decision): Errors {
   return errors;
 }
 
+function getAutomaticValue(catalog: Catalog, offer: Offer, kind: Criterion['kind']) {
+  if (kind === 'remaining') return getFinance(catalog, offer).remaining;
+  if (kind === 'workDays') return getWorkSchedule(offer).workDays;
+  if (kind === 'workHours') return getWorkSchedule(offer).workHours;
+  return null;
+}
+
 export function getScoringInput(catalog: Catalog, decision: Decision) {
   return {
     alternatives: decision.offers.map((offer) => ({
@@ -276,8 +341,8 @@ export function getScoringInput(catalog: Catalog, decision: Decision) {
       values: Object.fromEntries(
         decision.criteria.map(({ id, kind }) => [
           id,
-          (kind === 'remaining'
-            ? getFinance(catalog, offer).remaining
+          (isAutomaticCriterion(kind)
+            ? getAutomaticValue(catalog, offer, kind)
             : parseNumber(offer.values[id] ?? '')) ?? NaN,
         ])
       ),
